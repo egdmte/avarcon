@@ -55,6 +55,7 @@ export function build() {
     fs.writeFileSync(path.join(dir, 'index.html'), page.replace(/\{\{(\w+)\}\}/g, (m, k) => { if (!(k in fill)) throw new Error(`No "${k}" in text.json for ${lang}`); return fill[k]; }));
   }
   const license = fs.readFileSync(path.join(root, 'LICENSE'), 'utf8');
+  fs.cpSync(path.join(here, 'fonts'), path.join(dist, 'fonts'), { recursive: true });
   for (const f of ['style.css', 'app.js']) fs.copyFileSync(path.join(here, f), path.join(dist, f));
   fs.writeFileSync(path.join(dist, 'favicon.svg'), svg.home.replace('<svg', '<svg color="#0a6f73"'));
   fs.writeFileSync(path.join(dist, 'license.txt'), license);
@@ -64,7 +65,7 @@ export function build() {
 
 console.log(build());
 if (process.argv.includes('--serve')) {
-  const types = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.svg': 'image/svg+xml', '.zip': 'application/zip', '.txt': 'text/plain; charset=utf-8' };
+  const types = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.svg': 'image/svg+xml', '.woff2': 'font/woff2', '.zip': 'application/zip', '.txt': 'text/plain; charset=utf-8' };
   let timer; const again = () => { clearTimeout(timer); timer = setTimeout(() => { try { console.log(build()); } catch (e) { console.error(e.message); } }, 400); };
   fs.watch(path.join(root, 'icons'), again); fs.watch(here, (e, f) => f && !f.startsWith('dist') && again());
   http.createServer((q, r) => {

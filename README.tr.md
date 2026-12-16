@@ -67,3 +67,5 @@ Eksik ikonlar ve daha iyi arama kelimeleri için [GitHub’da bir konu aç](http
 ## Lisans
 
 [MIT](LICENSE). İkonları ticari işler dahil her yerde kullanabilirsin. İkon dosyalarının kendisini paylaşırsan lisans metnini de yanına ekle.
+
+Web sitesinde kullanılan [Public Sans](https://github.com/uswds/public-sans) yazı tipinin kendi [açık lisansı](site/fonts/OFL.txt) var.

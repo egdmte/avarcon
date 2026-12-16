@@ -65,3 +65,5 @@ Ideas for missing icons and better search words are welcome: [open an issue](htt
 ## License
 
 [MIT](LICENSE). Use the icons anywhere, including commercial work. If you share the icon files themselves, keep the license text with them.
+
+The website uses the [Public Sans](https://github.com/uswds/public-sans) font, which has its own [open license](site/fonts/OFL.txt).
