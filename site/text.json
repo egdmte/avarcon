@@ -1,0 +1,72 @@
+{
+  "en": {
+    "title": "Avarcon: {n} icons with a Turkish accent",
+    "description": "{n} rounded line icons for apps and websites, from carts and batteries to dolmuş, simit and tea. Search, copy as SVG or JSX, or download them all.",
+    "homeLink": "Avarcon home",
+    "headline": "{n} icons with a Turkish accent",
+    "intro": "You get the cart, the bell and the battery. You also get the dolmuş, the simit and the tea.",
+    "downloadAll": "Download all icons",
+    "street": "A few local icons",
+    "searchLabel": "Search icons",
+    "searchHint": "Search in English or Turkish",
+    "size": "Icon size in pixels",
+    "categories": "Categories",
+    "selected": "Selected icon",
+    "close": "Close",
+    "copySvg": "Copy SVG",
+    "copyJsx": "Copy JSX",
+    "download": "Download",
+    "usingTitle": "Using the icons",
+    "use1": "They follow your text color",
+    "use1Text": "Paste the SVG into your page and set <code>color</code> in CSS. The icon takes it over.",
+    "use2": "They are drawn at 32 pixels",
+    "use2Text": "Lines are 2 pixels wide, with a 2 pixel margin all round. They also hold up at 24 and 16.",
+    "use3": "Small marks mean the same everywhere",
+    "use3Text": "A plus adds, a check confirms and a slash turns something off, always in the same style.",
+    "license": "Avarcon is free under the <a href=\"{base}license.txt\">MIT license</a>, also for commercial work. Missing an icon? <a href=\"https://github.com/egdmte/avarcon/issues\">Ask for it on GitHub</a>.",
+    "script": {
+      "dark": "Dark mode", "light": "Light mode", "one": "{n} icon for “{q}”", "many": "{n} icons for “{q}”",
+      "none": "No icon found for “{q}”. Try a shorter or more general word.",
+      "also": "Also found with: ", "copied": "{what} copied", "blocked": "Your browser blocked copying. Use Download instead."
+    },
+    "names": { "mosque": "mosque", "simit": "simit", "dolmus": "dolmuş", "tea": "tea", "ferry": "ferry", "turkish-coffee": "Turkish coffee", "tower": "tower", "baklava": "baklava" },
+    "groups": {}
+  },
+  "tr": {
+    "title": "Avarcon: Türk aksanlı {n} ikon",
+    "description": "Uygulamalar ve web siteleri için yuvarlak hatlı {n} çizgi ikon: sepetten pile, dolmuştan simide ve çaya. Ara, SVG veya JSX olarak kopyala ya da hepsini indir.",
+    "homeLink": "Avarcon ana sayfa",
+    "headline": "Türk aksanlı {n} ikon",
+    "intro": "Sepet, zil ve pil burada. Dolmuş, simit ve çay da.",
+    "downloadAll": "Tüm ikonları indir",
+    "street": "Bizden birkaç ikon",
+    "searchLabel": "İkon ara",
+    "searchHint": "Türkçe veya İngilizce ara",
+    "size": "Piksel olarak ikon boyutu",
+    "categories": "Kategoriler",
+    "selected": "Seçili ikon",
+    "close": "Kapat",
+    "copySvg": "SVG kopyala",
+    "copyJsx": "JSX kopyala",
+    "download": "İndir",
+    "usingTitle": "İkonları kullanmak",
+    "use1": "Yazının rengini alırlar",
+    "use1Text": "SVG kodunu sayfana yapıştır ve CSS’te <code>color</code> değerini ver. İkon o rengi alır.",
+    "use2": "32 piksele göre çizildiler",
+    "use2Text": "Çizgiler 2 piksel kalınlığında, her kenarda 2 piksel boşluk var. 24 ve 16 pikselde de net görünürler.",
+    "use3": "Küçük işaretler her yerde aynı anlamda",
+    "use3Text": "Artı ekler, tik onaylar, eğik çizgi kapatır. Hepsi aynı tarzda çizildi.",
+    "license": "Avarcon, <a href=\"{base}license.txt\">MIT lisansıyla</a> ücretsizdir; ticari işlerde de kullanabilirsin. Eksik bir ikon mu var? <a href=\"https://github.com/egdmte/avarcon/issues\">GitHub’da iste</a>.",
+    "script": {
+      "dark": "Koyu mod", "light": "Açık mod", "one": "“{q}” için {n} ikon", "many": "“{q}” için {n} ikon",
+      "none": "“{q}” için ikon bulunamadı. Daha kısa veya daha genel bir kelime dene.",
+      "also": "Şu kelimelerle de bulunur: ", "copied": "{what} kopyalandı", "blocked": "Tarayıcın kopyalamaya izin vermedi. Bunun yerine İndir’i kullan."
+    },
+    "names": { "mosque": "cami", "simit": "simit", "dolmus": "dolmuş", "tea": "çay", "ferry": "vapur", "turkish-coffee": "Türk kahvesi", "tower": "kule", "baklava": "baklava" },
+    "groups": {
+      "Interface": "Arayüz", "Arrows": "Oklar", "Layout": "Yerleşim", "Device": "Cihaz", "Media": "Medya", "Files and editing": "Dosya ve düzenleme",
+      "Communication": "İletişim", "Shopping": "Alışveriş", "Transportation": "Ulaşım", "City": "Şehir", "Government": "Devlet", "Sports": "Spor",
+      "Faces": "Yüzler", "Food and drink": "Yiyecek ve içecek", "Weather": "Hava durumu", "Health": "Sağlık", "New": "Yeni"
+    }
+  }
+}

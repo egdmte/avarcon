@@ -1,5 +1,7 @@
 # Avarcon
 
+**English** · [Türkçe](README.tr.md)
+
 356 rounded line icons with a Turkish accent. You get the cart, the bell and the battery. You also get the dolmuş, the simit and the tea.
 
 <picture>
@@ -48,13 +50,13 @@ Every icon is a plain SVG file in [`icons/`](icons). Copy its code into your pag
 
 ## Website
 
-The website in `site/` lets you search the icons in English and Turkish. Run it with [Node.js](https://nodejs.org) 22.2 or newer; there is nothing to install:
+The website in `site/` is in English and Turkish, and so is its search. Run it with [Node.js](https://nodejs.org) 22.2 or newer; there is nothing to install:
 
 ```
 npm run site
 ```
 
-Then open http://localhost:4828. Categories and search words live in [`site/tags.txt`](site/tags.txt).
+Then open http://localhost:4828, or http://localhost:4828/tr/ for Turkish. The text of both is in [`site/text.json`](site/text.json). Categories and search words live in [`site/tags.txt`](site/tags.txt).
 
 ## Contributing
 

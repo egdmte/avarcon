@@ -108,7 +108,8 @@ code{font:inherit;font-weight:600;color:var(--text)}
   .panel{grid-template-columns:96px minmax(0,1fr);gap:14px}
   .actions>*{padding:10px;font-size:14px}
 }
-@media (max-width:480px){.sizes{display:none}}
+@media (max-width:480px){.sizes{display:none}.links{gap:12px}.links a,.theme{font-size:14px}.theme{padding:6px 10px}}
+@media (max-width:374px){.repo{display:none}}
 @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 
 /* Motion. The resting state never depends on it, so without motion everything simply stands still. */
