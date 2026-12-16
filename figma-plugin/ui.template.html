@@ -1,0 +1,53 @@
+<!doctype html>
+<meta charset="utf-8">
+<style>
+  body { margin: 0; padding: 16px; font: 12px/1.5 Inter, system-ui, sans-serif; color: var(--figma-color-text); background: var(--figma-color-bg); }
+  p { margin: 0 0 6px; color: var(--figma-color-text-secondary); }
+  #s { font-weight: 600; color: var(--figma-color-text); }
+</style>
+<p id="s" role="status">Connecting…</p>
+<p id="d"></p>
+<p>Keep this window open while you work. It closes if you run another plugin.</p>
+<script>
+const base = 'http://localhost:__PORT__/plugin/', token = '__TOKEN__';
+const el = id => document.getElementById(id);
+const call = (route, body) => fetch(base + route, {
+  method: body ? 'POST' : 'GET',
+  headers: { 'content-type': 'application/json', 'x-avarcon-token': token },
+  body: body && JSON.stringify(body)
+}).then(r => r.json());
+let online = false, lastSync = null;
+async function sendSync() {
+  if (!lastSync) return;
+  const r = await call('sync', lastSync);
+  el('d').textContent = r.ignored || r.error || `${r.icons} icons synced at ${new Date().toLocaleTimeString()}`;
+}
+onmessage = async e => {
+  const m = e.data.pluginMessage;
+  if (!m) return;
+  try {
+    if (m.type === 'sync') { lastSync = m.body; await sendSync(); }
+    else if (m.type === 'result') await call('result', m);
+    else if (m.type === 'note') el('d').textContent = m.text;
+  } catch (err) { /* the loop below reports a lost connection and syncs again */ }
+};
+async function loop() {
+  for (;;) {
+    try {
+      if (!online) { await sendSync(); }
+      const wait = call('next');
+      if (!online) { online = true; el('s').textContent = 'Connected'; }
+      const command = await wait;
+      if (command && command.error) throw new Error(command.error);
+      if (command) parent.postMessage({ pluginMessage: { type: 'command', command } }, '*');
+    } catch (err) {
+      online = false;
+      el('s').textContent = 'Not connected';
+      el('d').textContent = 'Start the bridge with start.cmd.';
+      await new Promise(r => setTimeout(r, 2000));
+    }
+  }
+}
+parent.postMessage({ pluginMessage: { type: 'ready' } }, '*');
+loop();
+</script>

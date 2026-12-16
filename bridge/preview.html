@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Avarcon live preview</title>
+<style>
+  :root { color-scheme: light dark; --bg: light-dark(#f4f5f3, #101211); --fg: light-dark(#161a18, #eef1ef); --dim: light-dark(#5d6661, #98a39d); --line: light-dark(#d8dcd9, #2a2f2c); --hit: light-dark(#e4e8e5, #1d211f); --new: light-dark(#0b7a53, #52d6a0); }
+  :root[data-theme=light] { color-scheme: light } :root[data-theme=dark] { color-scheme: dark }
+  * { box-sizing: border-box }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 14px/1.45 system-ui, sans-serif }
+  header { position: sticky; top: 0; z-index: 1; display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; padding: 14px 24px; background: var(--bg); border-bottom: 1px solid var(--line) }
+  h1 { font-size: 17px; margin: 0; letter-spacing: -.01em }
+  #status { color: var(--dim); margin-right: auto }
+  input[type=search] { width: 180px; padding: 7px 10px; border: 1px solid var(--line); border-radius: 9px; background: transparent; color: inherit; font: inherit }
+  fieldset { display: flex; gap: 2px; border: 0; padding: 0; margin: 0 }
+  label.opt { position: relative; padding: 6px 10px; border-radius: 9px; cursor: pointer; color: var(--dim) }
+  label.opt:hover { color: var(--fg) }
+  label.opt:has(:checked) { background: var(--hit); color: var(--fg) }
+  label.opt:has(:focus-visible), button:focus-visible, input[type=search]:focus-visible { outline: 2px solid var(--new); outline-offset: 2px }
+  label.opt input { position: absolute; opacity: 0 }
+  .vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%) }
+  main { display: grid; grid-template-columns: repeat(auto-fill, minmax(max(116px, calc(var(--size) * 1.5 + 24px)), 1fr)); gap: 4px; padding: 20px }
+  button { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 12px; min-height: calc(var(--size) + 68px); padding: 16px 6px 12px; border: 0; border-radius: 14px; background: transparent; color: inherit; font: inherit; cursor: pointer }
+  button:hover { background: var(--hit) }
+  button > span:first-child { flex: 1; display: grid; place-items: center }
+  button > span:last-child { font-size: 12px; color: var(--dim); overflow-wrap: anywhere; text-align: center }
+  button.changed > span:last-child { color: var(--new); font-weight: 600 }
+  #empty { padding: 64px 24px; max-width: 52ch; color: var(--dim) }
+</style>
+<header>
+  <h1>Avarcon</h1>
+  <span id="status" role="status">Connecting…</span>
+  <input type="search" id="q" placeholder="Find an icon" aria-label="Find an icon">
+  <fieldset id="sizes"><legend class="vh">Size</legend></fieldset>
+  <fieldset id="themes"><legend class="vh">Background</legend></fieldset>
+</header>
+<p id="empty" hidden></p>
+<main id="grid"></main>
+<script>
+const $ = id => document.getElementById(id), root = document.documentElement;
+let data = { icons: [], changed: [] }, size = 32, note = null;
+const options = (box, name, values, start, pick) => {
+  for (const [v, text] of values) {
+    const l = document.createElement('label'); l.className = 'opt';
+    const i = Object.assign(document.createElement('input'), { type: 'radio', name, value: v, checked: v === start });
+    i.onchange = () => pick(v); l.append(i, text); box.append(l);
+  }
+  pick(start);
+};
+function draw() {
+  const q = $('q').value.trim().toLowerCase(), shown = data.icons.filter(i => i.name.includes(q));
+  $('grid').replaceChildren(...shown.map(i => {
+    const b = document.createElement('button'), pic = document.createElement('span'), name = document.createElement('span');
+    // Loose icons share one scale, so size differences between them stay visible.
+    const k = size / (i.canvas ? Math.max(i.w, i.h) : 34);
+    const img = new DOMParser().parseFromString(i.svg, 'image/svg+xml').documentElement;
+    img.setAttribute('width', i.w * k); img.setAttribute('height', i.h * k); img.setAttribute('aria-hidden', 'true');
+    pic.append(document.adoptNode(img)); name.textContent = i.name; b.append(pic, name); b.title = 'Copy SVG'; b.setAttribute('aria-label', 'Copy ' + i.name);
+    if (data.changed.includes(i.name)) b.className = 'changed';
+    b.onclick = async () => { try { await navigator.clipboard.writeText(i.svg); say(`Copied ${i.name}`); } catch { say('Could not copy'); } };
+    return b;
+  }));
+  $('empty').hidden = shown.length > 0;
+  $('empty').textContent = data.icons.length ? `No icon is called “${q}”.` : 'No icons yet. In Figma, open the Avarcon file and run Plugins > Development > Avarcon Bridge.';
+}
+function status() {
+  $('status').textContent = note || data.warning || (data.connected ? `Live from Figma, ${data.icons.length} icons` : `Figma is not connected${data.icons.length ? `, showing the last ${data.icons.length} icons` : ''}`);
+}
+function say(t) { note = t; status(); clearTimeout(say.t); say.t = setTimeout(() => { note = null; status(); }, 1800); }
+options($('sizes'), 'size', [16, 24, 32, 64].map(n => [n, String(n)]), 32, v => { size = v; root.style.setProperty('--size', v + 'px'); draw(); });
+options($('themes'), 'theme', [['', 'Auto'], ['light', 'Light'], ['dark', 'Dark']], '', v => { v ? root.dataset.theme = v : delete root.dataset.theme; });
+$('q').oninput = draw;
+const live = new EventSource('/events');
+live.onmessage = e => {
+  const d = JSON.parse(e.data), same = d.syncedAt === data.syncedAt;
+  if (same) d.changed = data.changed;
+  data = d; status(); if (!same) draw();
+};
+live.onerror = () => { $('status').textContent = 'The bridge has stopped. Start it with start.cmd.'; };
+</script>
+</html>

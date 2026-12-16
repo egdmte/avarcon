@@ -1,0 +1,14 @@
+{
+  "name": "Avarcon Bridge",
+  "id": "avarcon-bridge-local",
+  "api": "1.0.0",
+  "main": "code.js",
+  "ui": "ui.html",
+  "editorType": ["figma"],
+  "documentAccess": "dynamic-page",
+  "networkAccess": {
+    "allowedDomains": ["none"],
+    "reasoning": "Talks only to the Avarcon bridge running on this computer.",
+    "devAllowedDomains": ["http://localhost:4827"]
+  }
+}

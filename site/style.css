@@ -1,0 +1,149 @@
+:root{--turq:#2cc3bd;--ink:#06292e;--bg:#fff;--tile:#eff6f6;--line:#d3e3e3;--text:#06292e;--soft:#47666a;--link:#0a6f73;--on-link:#fff;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#06191d;--tile:#0d272c;--line:#1d4046;--text:#e6f4f3;--soft:#9dbabc;--link:#4fd6d0;--on-link:#06292e;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#06191d;--tile:#0d272c;--line:#1d4046;--text:#e6f4f3;--soft:#9dbabc;--link:#4fd6d0;--on-link:#06292e;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-padding-top:92px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:400 16px/1.5 'Public Sans',system-ui,sans-serif}
+ul{list-style:none;margin:0;padding:0}
+h1,h2,p,dl,dd{margin:0}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+svg{display:block}
+:focus-visible{outline:3px solid var(--link);outline-offset:2px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+.hero{background:var(--turq);color:var(--ink);overflow:hidden}
+.hero :focus-visible{outline-color:var(--ink)}
+.bar,.intro{padding-inline:clamp(16px,4vw,56px)}
+.bar{display:flex;justify-content:space-between;align-items:center;padding-block:20px}
+.logo{display:flex;align-items:flex-end;gap:3px;color:inherit;text-decoration:none;font-weight:800;font-size:27px;line-height:32px;letter-spacing:-.01em}
+.links{display:flex;align-items:center;gap:20px}
+.links a{color:inherit;font-weight:600;font-size:15px;text-underline-offset:4px}
+.theme{background:none;border:2px solid currentColor;border-radius:12px;padding:6px 14px;font-weight:600;font-size:15px}
+.intro{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(260px,1fr);gap:24px 56px;align-items:end;padding-block:clamp(28px,6vw,76px) clamp(28px,4vw,48px)}
+h1{font-weight:800;font-size:clamp(40px,7.4vw,104px);line-height:.96;letter-spacing:-.035em;text-wrap:balance}
+.intro p{font-size:clamp(17px,1.5vw,20px);max-width:34ch}
+.download{display:inline-block;margin-top:20px;background:var(--ink);color:#fff;text-decoration:none;font-weight:600;padding:12px 20px;border-radius:14px}
+.download:hover{background:#0c3f46}
+.street{display:flex;justify-content:space-between;gap:clamp(18px,2.4vw,36px);padding:0 clamp(16px,4vw,56px) 28px;overflow-x:auto;scrollbar-width:none}
+.street::-webkit-scrollbar{display:none}
+.street button{background:none;border:0;padding:4px;border-radius:20px}
+.street svg{width:clamp(80px,7.9vw,136px);height:auto}
+
+.tools{position:sticky;top:0;z-index:3;display:flex;gap:12px;align-items:center;padding:14px clamp(16px,4vw,56px);background:var(--bg);border-bottom:1px solid var(--line)}
+.search{flex:1;min-width:0}
+.search input{width:100%;height:48px;padding:0 18px;background:var(--tile);border:2px solid transparent;border-radius:15px}
+.search input::placeholder{color:var(--soft);opacity:1}
+.search input:focus{outline:0;border-color:var(--link)}
+.sizes{display:flex;margin:0;padding:4px;border:0;background:var(--tile);border-radius:15px}
+.sizes input{position:absolute;opacity:0}
+.sizes label{position:relative}
+.sizes span{display:grid;place-items:center;width:44px;height:40px;border-radius:11px;font-weight:600;font-size:15px;color:var(--soft);cursor:pointer}
+.sizes input:checked+span{background:var(--bg);color:var(--text)}
+.sizes input:focus-visible+span{outline:3px solid var(--link)}
+
+.layout{display:grid;grid-template-columns:190px minmax(0,1fr) 300px;gap:40px;padding:28px clamp(16px,4vw,56px) 72px;align-items:start}
+nav{position:sticky;top:104px;max-height:calc(100vh - 120px);overflow:auto}
+nav a{display:flex;justify-content:space-between;gap:8px;padding:5px 10px;margin-left:-10px;border-radius:10px;color:var(--soft);text-decoration:none;font-size:15px}
+nav a:hover{color:var(--text)}
+nav a[aria-current]{background:var(--tile);color:var(--text);font-weight:600}
+nav span{font-variant-numeric:tabular-nums}
+section{margin-bottom:40px}
+section h2{font-size:21px;font-weight:800;letter-spacing:-.01em;margin-bottom:14px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:8px}
+.tile{display:grid;grid-template-rows:1fr auto;justify-items:center;align-items:center;gap:6px;width:100%;height:116px;padding:16px 6px 10px;background:var(--tile);border:2px solid transparent;border-radius:20px}
+.tile svg{width:var(--size,32px);height:var(--size,32px)}
+.tile span{max-width:100%;font-size:12.5px;line-height:1.25;color:var(--soft);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tile:hover{border-color:var(--line)}
+.tile[aria-pressed=true]{background:var(--turq);color:var(--ink)}
+.tile[aria-pressed=true] span{color:var(--ink);font-weight:600}
+.status{margin-bottom:20px;color:var(--soft)}
+
+.panel{position:sticky;top:104px}
+.canvas{aspect-ratio:1;border-radius:24px;background-color:var(--tile);background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:calc(100%/16) calc(100%/16);overflow:hidden}
+.canvas svg{width:100%;height:100%}
+.panel h2{margin-top:16px;font-size:24px;font-weight:800;letter-spacing:-.015em;overflow-wrap:anywhere}
+.info>p{color:var(--soft);font-size:15px}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.actions>*{flex:1 1 auto;text-align:center;padding:10px 14px;border:2px solid var(--line);border-radius:14px;background:none;color:inherit;font-weight:600;font-size:15px;text-decoration:none}
+.actions>*:hover{border-color:var(--link)}
+.actions .main{flex-basis:100%;background:var(--link);border-color:var(--link);color:var(--on-link)}
+.info .said{display:flex;align-items:center;gap:6px;min-height:24px;margin-top:10px;color:var(--link);font-weight:600}
+.shut{display:none}
+
+footer{border-top:1px solid var(--line);padding:48px clamp(16px,4vw,56px) 72px}
+footer h2{font-size:28px;font-weight:800;letter-spacing:-.02em;margin-bottom:24px}
+dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px 48px}
+dt{font-weight:600;margin-bottom:4px}
+dd{color:var(--soft);max-width:44ch}
+code{font:inherit;font-weight:600;color:var(--text)}
+
+.license{margin-top:40px;color:var(--soft)}
+.license a{color:var(--link);font-weight:600}
+
+@media (max-width:1120px){
+  .layout{grid-template-columns:170px minmax(0,1fr);gap:28px}
+  .panel{position:fixed;inset:auto 0 0;top:auto;z-index:5;display:none;grid-template-columns:132px minmax(0,1fr);gap:18px;padding:18px clamp(16px,4vw,56px);background:var(--bg);border-top:1px solid var(--line);border-radius:24px 24px 0 0;box-shadow:0 -12px 40px rgb(6 41 46/.18)}
+  .panel.open{display:grid}
+  .panel h2{margin:0 44px 0 0;font-size:20px}
+  .canvas{align-self:start}
+  .actions{margin-top:12px}
+  .actions .main{flex-basis:auto}
+  .info .said{margin-top:6px}
+  .shut{display:grid;place-items:center;position:absolute;right:12px;top:12px;width:44px;height:44px;border:0;background:none;font-size:28px;line-height:1}
+  body.sheet{padding-bottom:210px}
+}
+@media (max-width:760px){
+  html{scroll-padding-top:150px}
+  .intro{grid-template-columns:1fr}
+  .tools{flex-wrap:nowrap;padding-block:10px;gap:8px;border:0}
+  .sizes span{width:34px}
+  .layout{display:block;padding-top:0}
+  nav{position:sticky;top:68px;z-index:2;margin-inline:calc(-1*clamp(16px,4vw,56px));padding:0 clamp(16px,4vw,56px) 10px;background:var(--bg);border-bottom:1px solid var(--line);overflow-x:auto;scrollbar-width:none}
+  nav::-webkit-scrollbar{display:none}
+  nav ul{display:flex;gap:4px;width:max-content}
+  nav a{margin:0;padding:8px 12px;white-space:nowrap}
+  main{padding-top:24px}
+  .tiles{grid-template-columns:repeat(auto-fill,minmax(98px,1fr))}
+  .panel{grid-template-columns:96px minmax(0,1fr);gap:14px}
+  .actions>*{padding:10px;font-size:14px}
+}
+@media (max-width:480px){.sizes{display:none}}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+
+/* Motion. The resting state never depends on it, so without motion everything simply stands still. */
+@media (prefers-reduced-motion:no-preference){
+  /* Lines draw themselves, then solid shapes fade in. Needs pathLength="1" on the paths. */
+  .draw path[stroke]{animation:draw .9s var(--wait,0ms) cubic-bezier(.6,0,.2,1) backwards}
+  .draw path:not([stroke]){animation:appear .25s calc(var(--wait,0ms) + .6s) backwards}
+  .canvas .draw path[stroke]{animation-duration:.6s}
+  .canvas .draw path:not([stroke]){animation-delay:.35s}
+  .said .draw path[stroke]{animation-duration:.3s}
+
+  .tile svg{transition:transform .16s ease-out}
+  .tile:hover svg{transform:scale(1.14)}
+  .tile:active svg{transform:scale(.94)}
+  .actions>*,.download{transition:transform .12s ease-out}
+  .actions>*:active,.download:active{transform:scale(.97)}
+
+  /* Each local icon has its own move. nth-child follows the order of the paths in the Figma drawing. */
+  .street svg{overflow:visible}
+  .street [data-open=dolmus] svg{overflow:hidden}
+  .play[data-open=dolmus] path{animation:drive 1.3s cubic-bezier(.5,0,.3,1)}
+  .play[data-open=simit] svg{animation:roll 1s cubic-bezier(.5,0,.2,1)}
+  .play[data-open=ferry] svg{animation:rock 1.6s ease-in-out;transform-origin:50% 80%}
+  .play[data-open=tea] path:first-child{animation:wobble .9s ease-in-out;transform-origin:16px 24.5px}
+  .play[data-open=turkish-coffee] path:nth-child(n+3){animation:steam 1.2s ease-in-out}
+  .play[data-open=turkish-coffee] path:nth-child(4){animation-delay:.15s}
+  .play[data-open=baklava] path:is(:first-child,:nth-child(4)){animation:lift .9s cubic-bezier(.3,0,.2,1)}
+}
+@media (prefers-reduced-motion:no-preference) and (max-width:1120px){.panel.open{animation:sheet .28s cubic-bezier(.2,.8,.2,1)}}
+@keyframes draw{from{stroke-dasharray:1.01 2;stroke-dashoffset:1.06}to{stroke-dasharray:1.01 2;stroke-dashoffset:0}}
+@keyframes appear{from{opacity:0}}
+@keyframes drive{45%{transform:translateX(34px);animation-timing-function:step-end}46%{transform:translateX(-34px);animation-timing-function:cubic-bezier(.2,.7,.3,1)}}
+@keyframes roll{to{transform:rotate(360deg)}}
+@keyframes rock{20%{transform:rotate(-7deg)}50%{transform:rotate(5deg)}78%{transform:rotate(-3deg)}}
+@keyframes wobble{20%{transform:rotate(-7deg)}50%{transform:rotate(5deg)}78%{transform:rotate(-2deg)}}
+@keyframes steam{45%{transform:translateY(-3px);opacity:0}46%{transform:translateY(2px);opacity:0}}
+@keyframes lift{45%,55%{transform:translateY(-3.5px)}}
+@keyframes sheet{from{transform:translateY(100%)}}

@@ -1,0 +1,10 @@
+# Local secrets
+bridge/.token
+figma-plugin/ui.html
+
+# Made by the tools
+site/dist
+icons/index.json
+
+# Sketches from the drawing phase, replaced by the Figma file
+drafts

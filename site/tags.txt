@@ -1,0 +1,373 @@
+# One line per icon: name: search words in English and Turkish. A line starting with "=" starts a category.
+= Interface
+home: house main start ev anasayfa
+home-filled: house main solid ev anasayfa
+search: find magnifier look ara arama büyüteç
+zoom-in: magnifier enlarge plus yakınlaştır
+zoom-out: magnifier shrink minus uzaklaştır
+settings: gear cog options preferences ayarlar dişli
+filter: funnel sort süz filtre
+menu: hamburger navigation lines menü
+more: dots options ellipsis daha fazla
+widgets: apps blocks dashboard bileşen
+add: plus new create ekle artı yeni
+remove: minus delete subtract çıkar eksi
+close: x cancel dismiss kapat iptal çarpı
+check: done tick ok confirm onay tamam
+check-circle: done success tick confirm onay başarılı
+close-circle: error cancel x fail hata iptal
+asterisk: star required wildcard yıldız zorunlu
+info: information about details bilgi hakkında
+help: question support faq yardım soru destek
+warning: alert caution danger triangle uyarı dikkat tehlike
+heart: like favorite love kalp beğen favori
+star: favorite rating bookmark yıldız puan favori
+star-half: rating review yarım yıldız puan
+eye: view show visible watch göz göster
+eye-off: hide hidden invisible gizle
+lock: secure private password kilit gizli şifre
+lock-open: unlock access kilit aç
+key: password access unlock anahtar şifre
+fingerprint: biometric touch id identity parmak izi
+bell: notification alert reminder bildirim zil
+bell-off: mute silent notification sessiz bildirim kapalı
+calendar: date event schedule takvim tarih etkinlik
+clock: time hour saat zaman
+loader: loading spinner wait progress yükleniyor bekle
+refresh: reload sync update arrows yenile güncelle
+restart: reload redo reset yeniden başlat
+download: save arrow down indir
+upload: send arrow up yükle
+external-link: open new tab outside dış bağlantı yeni sekme
+link: url chain connect bağlantı zincir
+share: send nodes social paylaş
+trash: delete bin remove garbage çöp sil
+login: sign in enter giriş oturum aç
+logout: sign out exit leave çıkış oturum kapat
+fullscreen: expand maximize enlarge tam ekran
+fullscreen-exit: shrink minimize collapse tam ekrandan çık
+= Arrows
+arrow-up: direction north yukarı ok
+arrow-down: direction south aşağı ok
+arrow-left: direction back west sol geri ok
+arrow-right: direction forward next east sağ ileri ok
+chevron-up: caret collapse yukarı
+chevron-down: caret expand dropdown aşağı
+chevron-left: caret back previous sol geri
+chevron-right: caret next forward sağ ileri
+= Layout
+window: browser app frame pencere tarayıcı
+window-lira: browser payment money price pencere ödeme para
+terminal: console code command shell komut kod
+panel-left: sidebar layout kenar çubuğu sol
+panel-right: sidebar layout kenar çubuğu sağ
+panel-bottom: drawer layout alt panel
+split-left: columns layout bölünmüş sol
+split-right: columns layout bölünmüş sağ
+split-right-open: sidebar expand layout aç
+split-right-close: sidebar collapse layout kapat
+split-stack: rows layout horizontal satır
+= Device
+shutdown: power off on button kapat güç
+plug: power electricity charge fiş elektrik
+battery-empty: power charge dead pil batarya boş
+battery-low: power charge pil batarya düşük
+battery-medium: power charge half pil batarya yarım
+battery-full: power charge pil batarya dolu
+battery-charging: power bolt lightning pil batarya şarj
+wifi: internet network wireless kablosuz ağ
+wifi-low: internet network weak signal zayıf kablosuz ağ
+wifi-off: internet offline disconnected çevrimdışı kablosuz
+bluetooth: wireless connect device kablosuz
+bluetooth-off: wireless disconnect kablosuz kapalı
+signal: reception bars mobile network çekim sinyal
+hotspot: tethering broadcast share internet erişim noktası
+brightness: light screen display parlaklık ekran ışık
+brightness-low: dim light screen parlaklık kısık
+moon: night dark mode sleep ay gece karanlık
+= Media
+play: start video music oynat başlat
+pause: hold video music duraklat
+stop: end video music durdur
+next: skip forward track sonraki
+previous: skip back track önceki
+fast-forward-end: skip last track son ileri sar
+rewind-start: skip first beginning başa sar
+forward-5: skip seconds ahead 5 saniye ileri
+forward-10: skip seconds ahead 10 saniye ileri
+forward-15: skip seconds ahead 15 saniye ileri
+back-5: skip seconds rewind 5 saniye geri
+back-10: skip seconds rewind 10 saniye geri
+back-15: skip seconds rewind 15 saniye geri
+volume: sound speaker audio ses hoparlör
+volume-low: sound speaker quiet ses kısık
+volume-medium: sound speaker ses orta
+volume-high: sound speaker loud ses yüksek
+shuffle: random mix music karıştır karışık
+repeat: loop again music tekrarla döngü
+camera: photo picture lens kamera fotoğraf
+= Files and editing
+file: document page paper dosya belge
+file-add: document new create dosya ekle yeni
+file-check: document done approved dosya onay
+file-text: document article notes dosya metin
+file-code: document programming script dosya kod
+file-image: document picture photo dosya resim
+folder: directory files klasör
+folder-open: directory files klasör açık
+folder-add: directory new create klasör ekle yeni
+folder-check: directory done klasör onay
+folder-lock: directory private secure klasör kilitli gizli
+save: floppy disk store kaydet disket
+copy: duplicate clone kopyala
+clipboard: paste board pano yapıştır
+clipboard-list: tasks notes checklist pano liste görev
+clipboard-check: tasks done checklist pano onay görev
+edit: pencil write change düzenle kalem
+undo: back revert geri al
+redo: forward again yinele
+crop: trim cut image kırp
+cut: scissors trim kes makas
+image: picture photo gallery resim fotoğraf görsel
+text: type font letter metin yazı
+bold: text format strong kalın
+italic: text format slanted eğik
+underline: text format altı çizili
+align-left: text format sola hizala
+align-center: text format ortala
+align-right: text format sağa hizala
+list: bullets items liste madde
+list-numbered: ordered numbers steps numaralı liste
+= Communication
+mail: email letter envelope inbox posta mektup
+mail-open: email letter read envelope posta okundu
+chat: message bubble comment talk sohbet mesaj yorum
+chat-text: message bubble comment sohbet mesaj yazı
+chats: messages conversation bubbles sohbet mesajlar
+send: paper plane message submit gönder
+phone: call telephone contact telefon ara
+phone-incoming: call receive gelen arama telefon
+phone-missed: call unanswered cevapsız arama telefon
+phone-off: call hang up end telefon kapat
+microphone: voice record audio mikrofon ses kayıt
+microphone-off: mute silent mikrofon sessiz kapalı
+video: camera call record meeting görüntülü kamera
+video-off: camera call hidden görüntü kapalı kamera
+user: person account profile kullanıcı kişi profil hesap
+users: people group team kullanıcılar kişiler ekip
+user-add: person invite new account kişi ekle davet
+megaphone: announce marketing loud duyuru megafon
+= Shopping
+cart: shopping basket buy checkout sepet alışveriş
+cart-add: shopping buy plus sepete ekle
+cart-remove: shopping minus sepetten çıkar
+cart-check: shopping order done sepet onay sipariş
+cart-fast: shopping express delivery quick hızlı sepet teslimat
+basket: shopping market groceries sepet market
+shopping-bag: buy store purchase alışveriş çanta poşet
+shopping-bag-add: buy store plus alışveriş çanta ekle
+store: shop market business mağaza dükkan
+tag: price label sale etiket fiyat
+coupon: discount voucher offer kupon indirim
+percent: discount sale rate yüzde indirim
+gift: present surprise box hediye
+card: credit debit payment bank kart kredi ödeme
+card-add: credit payment new kart ekle
+card-off: credit payment declined kart reddedildi
+card-contactless: credit nfc tap payment temassız kart ödeme
+wallet: money payment purse cüzdan para
+cash: money banknote bill nakit para
+coins: money change savings bozuk para
+lira-square: money turkish currency türk lirası para
+hand-lira: pay money give payment ödeme para el lira
+receipt: bill invoice purchase fiş fatura
+receipt-lira: bill invoice money fiş fatura lira
+package: box parcel delivery shipping paket kargo kutu
+package-open: box parcel unboxing paket açık kutu
+package-check: box delivered done paket teslim edildi
+package-return: box refund send back iade paket
+barcode: scan product code barkod
+qr-code: scan code link karekod
+= Transportation
+car: auto vehicle drive araba otomobil
+taxi: cab ride yellow taksi
+bus: public transport vehicle otobüs toplu taşıma
+dolmus: minibus shared taxi minibüs dolmuş
+metro: subway underground train tünel
+tram: streetcar rail public transport tramvay
+train: rail railway station tren
+ferry: boat ship bosphorus vapur feribot
+sailboat: boat yacht sailing yelkenli tekne
+ship: boat vessel sea cruise gemi deniz
+plane: airplane flight travel uçak uçuş
+plane-takeoff: airplane departure flight uçak kalkış
+plane-landing: airplane arrival flight uçak iniş
+helicopter: chopper flight aircraft helikopter
+truck: delivery lorry shipping cargo kamyon kargo nakliye
+van: delivery vehicle minibus kamyonet panelvan
+motorcycle: motorbike courier ride motosiklet kurye
+scooter: kick electric ride skuter
+bicycle: bike cycling ride bisiklet
+cable-car: gondola lift mountain teleferik
+fuel: gas petrol station pump benzin yakıt
+charging-station: electric car ev power şarj istasyonu
+parking: car park lot otopark
+traffic-light: signal stop go trafik ışığı lamba
+road: street highway route yol cadde
+steering-wheel: drive car driver direksiyon sürücü
+tire: wheel car rim lastik tekerlek jant
+seat: chair passenger reserve koltuk
+ticket: pass entry event bilet
+transit-card: travel pass istanbulkart ulaşım kartı akbil
+= City
+apartment: building home flat residential apartman bina daire
+office: building work company ofis iş yeri bina
+city: skyline buildings downtown şehir kent
+factory: industry plant production fabrika sanayi
+hospital: health doctor emergency hastane sağlık
+school: education students building okul eğitim
+school-bag: backpack education student okul çantası sırt
+hotel: stay travel accommodation otel konaklama
+museum: history art culture building müze tarih
+library: books read study kütüphane kitap
+theater: drama masks stage comedy tiyatro sahne
+stadium: arena sports match stadyum maç
+mosque: islam prayer religion minaret cami ibadet
+church: christian religion cross kilise ibadet
+synagogue: jewish religion star sinagog ibadet
+bridge: bosphorus crossing road köprü boğaz
+tower: galata landmark building kule
+park: tree bench nature outdoor bahçe
+tree: nature plant forest green ağaç doğa
+bench: seat park rest bank
+fountain: water park square çeşme fıskiye havuz
+streetlight: lamp light street night sokak lambası ışık
+map: location travel directions harita
+map-pin: location place marker address konum adres yer
+compass: direction navigate north explore pusula yön
+recycling: recycle environment green reuse geri dönüşüm çevre
+= Government
+id-card: identity citizen personal kimlik kartı
+passport: travel identity border visa pasaport vize
+driving-license: car identity driver ehliyet sürücü belgesi
+signature: sign contract agree imza sözleşme
+certificate: diploma award document sertifika belge diploma
+stamp: seal approve official mühür damga kaşe
+gavel: court law judge justice tokmak mahkeme hukuk
+scales: justice law balance court terazi adalet hukuk
+parliament: government assembly politics meclis devlet
+ballot-box: vote election democracy oy sandık seçim
+flag: country nation report bayrak ülke
+tax: percent finance document vergi
+shield: security protect safe kalkan güvenlik koruma
+shield-check: security protected verified güvenlik onay
+police-badge: officer sheriff security polis rozet
+police-car: patrol emergency vehicle polis arabası
+ambulance: emergency medical vehicle ambulans acil
+fire-truck: emergency firefighter vehicle itfaiye
+siren: alarm emergency alert acil ikaz
+call-112: emergency phone help number acil çağrı ara
+queue-ticket: number waiting line bank sıra numarası bekleme
+= Sports
+football: soccer ball match futbol top maç
+basketball: ball hoop nba basketbol top
+volleyball: ball net beach voleybol top
+tennis-ball: ball court tenis topu
+racket: tennis badminton raket tenis
+table-tennis: ping pong paddle masa tenisi pinpon
+bowling: ball pin strike bovling
+golf: hole flag ball golf
+boxing-glove: fight punch boks eldiven
+dumbbell: gym fitness weight workout dambıl spor salonu ağırlık
+swimming: pool water swim yüzme havuz
+running: run jog exercise koşu
+skiing: ski snow winter kayak
+target: goal aim arrow hedef ok
+whistle: referee coach düdük hakem
+stopwatch: timer time lap kronometre süre
+medal: award winner prize madalya ödül
+trophy: cup award winner kupa ödül şampiyon
+jersey: shirt tshirt team clothing forma tişört
+goal: football soccer net post kale gol
+= Faces
+smiley: grin happy joy gülen yüz mutlu
+happy: smile glad content mutlu gülümseme
+laughing: lol funny joy haha gülme kahkaha
+wink: flirt joke göz kırpma
+love: heart eyes adore aşk sevgi aşık
+kiss: love heart affection öpücük
+cool: sunglasses awesome havalı gözlük
+neutral: meh indifferent blank nötr ifadesiz
+mute: unsure awkward uneasy kararsız
+confused: puzzled unsure question şaşkın kafası karışık
+thinking: hmm wonder consider düşünen
+looking-left: side eye glance sola bakan
+looking-right: side eye glance sağa bakan
+surprised: wow oh amazed şaşırmış
+shocked: scared fear horrified şok korkmuş
+worried: nervous anxious concerned endişeli
+sad: unhappy down frown üzgün mutsuz
+cry: tear sad upset ağlayan üzgün
+sob: crying tears weep hıçkıra ağlama
+angry: mad annoyed kızgın sinirli
+furious: rage angry teeth öfkeli çok kızgın
+tired: sleepy yawn bored yorgun uykulu
+sick: ill nauseous unwell hasta
+dizzy: dead knocked out baş dönmesi sersem
+= Food and drink
+tea: turkish glass drink hot çay bardak
+turkish-coffee: cezve ibrik hot drink türk kahvesi
+coffee: cup mug hot drink kahve fincan
+teapot: caydanlik kettle brew çaydanlık demlik
+simit: bagel sesame ring bread gevrek
+ayran: yogurt drink yoğurt içecek
+doner: kebab meat shawarma döner et
+lahmacun: turkish pizza flatbread meat
+baklava: dessert sweet pistachio tatlı fıstık
+bread: loaf bakery baguette ekmek fırın
+pizza: slice italian fast food dilim
+burger: hamburger fast food sandwich
+egg: fried breakfast yumurta kahvaltı
+cheese: dairy wedge breakfast peynir
+apple: fruit healthy elma meyve
+watermelon: fruit slice summer karpuz meyve yaz
+ice-cream: cone dessert cold sweet dondurma
+cake: birthday party dessert candles pasta doğum günü
+water: glass drink su bardak
+fork-knife: restaurant eat dining cutlery çatal bıçak restoran yemek
+chef-hat: cook kitchen restaurant aşçı şef mutfak
+serving: restaurant waiter food dish servis garson yemek
+= Weather
+sun: sunny day light hot güneş gündüz
+cloud: cloudy sky overcast bulut bulutlu
+cloud-sun: partly cloudy day parçalı bulutlu güneşli
+cloud-moon: partly cloudy night parçalı bulutlu gece
+rain: drizzle wet shower yağmur
+rain-heavy: downpour wet pouring sağanak yağmur
+snow: snowy winter cold kar karlı
+snowflake: winter cold frozen ice kar tanesi kış soğuk
+storm: thunder lightning rain fırtına gök gürültüsü
+lightning: bolt thunder electricity fast şimşek yıldırım
+wind: windy breeze air rüzgar
+fog: mist haze sis
+rainbow: colors sky gökkuşağı
+thermometer: temperature fever hot cold termometre sıcaklık ateş
+umbrella: rain protect insurance şemsiye
+= Health
+heartbeat: pulse cardio life nabız kalp atışı
+helping-hand: care donate charity heart yardım bağış el
+pill: medicine drug capsule hap ilaç
+pill-bottle: medicine drug prescription ilaç kutusu
+pharmacy: medicine cross drugstore eczane ilaç
+eczane: pharmacy medicine drugstore ilaç
+stethoscope: doctor medical exam steteskop doktor muayene
+tooth: dentist dental teeth diş dişçi
+syringe: vaccine injection needle iğne aşı şırınga
+bandage: plaster wound injury yara bandı
+first-aid-kit: emergency medical help ilk yardım çantası
+blood-drop: donate donation blood type kan damla bağış
+wheelchair: accessible disability access tekerlekli sandalye engelli
+brain: mind think neurology beyin zihin
+lungs: breathe respiratory akciğer nefes
+bone: skeleton orthopedics kemik ortopedi
+mask: medical face protection maske koruma

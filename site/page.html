@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Avarcon: {{COUNT}} icons with a Turkish accent</title>
+<meta name="description" content="{{COUNT}} rounded line icons for apps and websites, from carts and batteries to dolmuş, simit and tea. Search, copy as SVG or JSX, or download them all.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400..800&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>try{const t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch{}</script>
+</head>
+<body>
+<header class="hero">
+  <div class="bar">
+    <a class="logo" href="./" aria-label="Avarcon home">{{LOGO}}<span>varcon</span></a>
+    <div class="links"><a href="https://github.com/egdmte/avarcon">GitHub</a><button class="theme" type="button" id="theme">Dark mode</button></div>
+  </div>
+  <div class="intro">
+    <h1>{{COUNT}} icons with a Turkish accent</h1>
+    <div>
+      <p>You get the cart, the bell and the battery. You also get the dolmuş, the simit and the tea.</p>
+      <a class="download" href="avarcon-icons.zip" download>Download all icons</a>
+    </div>
+  </div>
+  <ul class="street" aria-label="A few local icons">{{STREET}}</ul>
+</header>
+
+<div class="tools" role="search">
+  <label class="search"><span class="sr">Search icons</span><input id="q" type="search" placeholder="Search in English or Turkish" autocomplete="off" spellcheck="false"></label>
+  <fieldset class="sizes"><legend class="sr">Icon size in pixels</legend>
+    <label><input type="radio" name="size" value="16"><span>16</span></label>
+    <label><input type="radio" name="size" value="24"><span>24</span></label>
+    <label><input type="radio" name="size" value="32" checked><span>32</span></label>
+    <label><input type="radio" name="size" value="48"><span>48</span></label>
+  </fieldset>
+</div>
+
+<div class="layout">
+  <nav aria-label="Categories"><ul>{{NAV}}</ul></nav>
+  <main>
+    <p id="status" class="status" role="status" hidden></p>
+    {{GROUPS}}
+  </main>
+  <aside id="panel" class="panel" aria-label="Selected icon">
+    <button class="shut" type="button" id="shut" aria-label="Close">&times;</button>
+    <div class="canvas" id="canvas"></div>
+    <div class="info">
+      <h2 id="name"></h2>
+      <p id="tags"></p>
+      <div class="actions">
+        <button type="button" id="copy-svg" class="main">Copy SVG</button>
+        <button type="button" id="copy-jsx">Copy JSX</button>
+        <a id="save" download>Download</a>
+      </div>
+      <p class="said" id="said" role="status"></p>
+    </div>
+  </aside>
+</div>
+
+<footer>
+  <h2>Using the icons</h2>
+  <dl>
+    <div><dt>They follow your text color</dt><dd>Paste the SVG into your page and set <code>color</code> in CSS. The icon takes it over.</dd></div>
+    <div><dt>They are drawn at 32 pixels</dt><dd>Lines are 2 pixels wide, with a 2 pixel margin all round. They also hold up at 24 and 16.</dd></div>
+    <div><dt>Small marks mean the same everywhere</dt><dd>A plus adds, a check confirms and a slash turns something off, always in the same style.</dd></div>
+  </dl>
+  <p class="license">Avarcon is free under the <a href="license.txt">MIT license</a>, also for commercial work. Missing an icon? <a href="https://github.com/egdmte/avarcon/issues">Ask for it on GitHub</a>.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
