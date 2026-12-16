@@ -5,6 +5,7 @@
   "description": "356 rounded line icons with a Turkish accent, as plain SVG files",
   "keywords": ["icons", "icon set", "svg", "line icons", "turkish", "turkey"],
   "license": "MIT",
+  "homepage": "https://egdmte.github.io/avarcon/",
   "repository": { "type": "git", "url": "git+https://github.com/egdmte/avarcon.git" },
   "bugs": "https://github.com/egdmte/avarcon/issues",
   "type": "module",

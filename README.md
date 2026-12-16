@@ -4,6 +4,8 @@
 
 356 rounded line icons with a Turkish accent. You get the cart, the bell and the battery. You also get the dolmuş, the simit and the tea.
 
+**[Browse, search and download the icons](https://egdmte.github.io/avarcon/)**
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/overview-dark.svg">
   <img src="docs/overview-light.svg" alt="All 356 Avarcon icons">

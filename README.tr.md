@@ -4,6 +4,8 @@
 
 Türk aksanlı, yuvarlak hatlı 356 çizgi ikon. Sepet, zil ve pil burada. Dolmuş, simit ve çay da.
 
+**[İkonlara göz at, ara ve indir](https://egdmte.github.io/avarcon/tr/)**
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/overview-dark.svg">
   <img src="docs/overview-light.svg" alt="356 Avarcon ikonunun tamamı">
