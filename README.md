@@ -64,9 +64,9 @@ Then open http://localhost:4828, or http://localhost:4828/tr/ for Turkish. The t
 
 ## Contributing
 
-Ideas for missing icons and better search words are welcome: [open an issue](https://github.com/egdmte/avarcon/issues). The icons are drawn in Figma and synced to this folder with [Avarcon Bridge](bridge/README.md), so please suggest changes to a drawing instead of editing its SVG file.
+Ideas for missing icons and better search words are welcome: [open an issue](https://github.com/egdmte/avarcon/issues). The icons are drawn in Figma and synced to this folder with [Avarcon Bridge](bridge/README.md), so please suggest changes to a drawing instead of editing its SVG file. The drawing rules are in [`DESIGN.md`](DESIGN.md).
 
-Before a change goes in, `npm run check` tests every icon: the 32 × 32 frame, 2 px rounded strokes, `currentColor` only, artwork inside the frame, search words for each icon, the counts in this README, and icons that look almost the same as another one. GitHub runs it on every push and pull request, and the website is only published when it passes. Pairs that look alike on purpose are listed in [`scripts/similar-ok.txt`](scripts/similar-ok.txt).
+Before a change goes in, `npm run check` tests every icon: the 32 × 32 frame, 2 px rounded strokes, `currentColor` only, artwork at least 2 px from the edge, search words for each icon, the counts in this README, and icons that look almost the same as another one. GitHub runs it on every push and pull request, and the website is only published when it passes. Pairs that look alike on purpose are listed in [`scripts/similar-ok.txt`](scripts/similar-ok.txt).
 
 ## License
 

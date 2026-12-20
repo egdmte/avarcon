@@ -109,7 +109,7 @@ for (const n of names) {
   for (const s of list) { const r = s.stroked ? 1 : 0; for (const [x, y] of s.pts) { x0 = Math.min(x0, x - r); y0 = Math.min(y0, y - r); x1 = Math.max(x1, x + r); y1 = Math.max(y1, y + r); } }
   const clipped = /clip-path=/.test(svg), e = v => v.toFixed(1);
   if (!clipped && (x0 < -0.05 || y0 < -0.05 || x1 > SIZE + 0.05 || y1 > SIZE + 0.05)) error(where, `artwork runs past the frame (${e(x0)}, ${e(y0)} to ${e(x1)}, ${e(y1)}) and gets cut off`);
-  else if (!clipped && (x0 < MARGIN - .1 || y0 < MARGIN - .1 || x1 > SIZE - MARGIN + .1 || y1 > SIZE - MARGIN + .1)) warn(where, `artwork is closer than ${MARGIN} px to the edge (${e(x0)}, ${e(y0)} to ${e(x1)}, ${e(y1)})`);
+  else if (!clipped && (x0 < MARGIN - .1 || y0 < MARGIN - .1 || x1 > SIZE - MARGIN + .1 || y1 > SIZE - MARGIN + .1)) error(where, `artwork is closer than ${MARGIN} px to the edge (${e(x0)}, ${e(y0)} to ${e(x1)}, ${e(y1)})`);
   art[n] = cover(list);
 }
 

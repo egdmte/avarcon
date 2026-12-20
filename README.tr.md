@@ -66,9 +66,9 @@ Ardından http://localhost:4828/tr/ adresini aç. Arama kelimeleri [`site/tags.t
 
 ## Katkıda bulun
 
-Eksik ikonlar ve daha iyi arama kelimeleri için [GitHub’da bir konu aç](https://github.com/egdmte/avarcon/issues). İkonlar Figma’da çiziliyor ve bu klasöre [Avarcon Bridge](bridge/README.md) ile aktarılıyor. Bu yüzden bir çizimi değiştirmek istersen SVG dosyasını düzenlemek yerine bize yaz.
+Eksik ikonlar ve daha iyi arama kelimeleri için [GitHub’da bir konu aç](https://github.com/egdmte/avarcon/issues). İkonlar Figma’da çiziliyor ve bu klasöre [Avarcon Bridge](bridge/README.md) ile aktarılıyor. Bu yüzden bir çizimi değiştirmek istersen SVG dosyasını düzenlemek yerine bize yaz. Çizim kuralları [`DESIGN.md`](DESIGN.md) dosyasında (İngilizce).
 
-Bir değişiklik eklenmeden önce `npm run check` tüm ikonları denetler: 32 × 32 çerçeve, 2 px yuvarlak çizgiler, yalnızca `currentColor`, çerçevenin içinde kalan çizim, her ikon için arama kelimeleri, bu dosyadaki sayılar ve başka bir ikona çok benzeyen ikonlar. GitHub bunu her gönderimde ve çekme isteğinde çalıştırır, web sitesi de yalnızca denetim geçerse yayımlanır. Bilerek birbirine benzeyen ikonlar [`scripts/similar-ok.txt`](scripts/similar-ok.txt) dosyasında.
+Bir değişiklik eklenmeden önce `npm run check` tüm ikonları denetler: 32 × 32 çerçeve, 2 px yuvarlak çizgiler, yalnızca `currentColor`, kenardan en az 2 px içeride kalan çizim, her ikon için arama kelimeleri, bu dosyadaki sayılar ve başka bir ikona çok benzeyen ikonlar. GitHub bunu her gönderimde ve çekme isteğinde çalıştırır, web sitesi de yalnızca denetim geçerse yayımlanır. Bilerek birbirine benzeyen ikonlar [`scripts/similar-ok.txt`](scripts/similar-ok.txt) dosyasında.
 
 ## Lisans
 
