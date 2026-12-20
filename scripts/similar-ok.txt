@@ -1,0 +1,5 @@
+# Icons that look alike on purpose. One pair per line; the check stops warning about them.
+angry sad
+happy wink
+car taxi
+police-car taxi

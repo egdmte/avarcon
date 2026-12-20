@@ -2,13 +2,13 @@
 
 [English](README.md) · **Türkçe**
 
-Türk aksanlı, yuvarlak hatlı 510 çizgi ikon. Sepet, zil ve pil burada. Dolmuş, simit ve çay da.
+Türk aksanlı, yuvarlak hatlı 557 çizgi ikon. Sepet, zil ve pil burada. Dolmuş, simit ve çay da.
 
 **[İkonlara göz at, ara ve indir](https://egdmte.github.io/avarcon/tr/)**
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/overview-dark.svg">
-  <img src="docs/overview-light.svg" alt="510 Avarcon ikonunun tamamı">
+  <img src="docs/overview-light.svg" alt="557 Avarcon ikonunun tamamı">
 </picture>
 
 ## Bir ikonu kullan
@@ -29,21 +29,21 @@ Her ikon, [`icons/`](icons) klasöründe sade bir SVG dosyasıdır. Kodunu sayfa
 
 | Kategori | İkon |
 | --- | ---: |
-| Arayüz | 61 |
-| Oklar | 14 |
-| Yerleşim | 15 |
-| Cihaz | 55 |
-| Medya | 24 |
-| Dosya ve düzenleme | 55 |
-| İletişim | 34 |
-| Alışveriş | 42 |
-| Ulaşım | 33 |
-| Şehir | 35 |
+| Arayüz | 66 |
+| Oklar | 16 |
+| Yerleşim | 17 |
+| Cihaz | 61 |
+| Medya | 26 |
+| Dosya ve düzenleme | 62 |
+| İletişim | 42 |
+| Alışveriş | 47 |
+| Ulaşım | 36 |
+| Şehir | 39 |
 | Devlet | 23 |
 | Spor | 20 |
 | Yüzler | 24 |
 | Yiyecek ve içecek | 27 |
-| Hava durumu | 19 |
+| Hava durumu | 22 |
 | Sağlık | 17 |
 | Yazılım | 6 |
 | Kültür | 6 |
@@ -67,6 +67,8 @@ Ardından http://localhost:4828/tr/ adresini aç. Arama kelimeleri [`site/tags.t
 ## Katkıda bulun
 
 Eksik ikonlar ve daha iyi arama kelimeleri için [GitHub’da bir konu aç](https://github.com/egdmte/avarcon/issues). İkonlar Figma’da çiziliyor ve bu klasöre [Avarcon Bridge](bridge/README.md) ile aktarılıyor. Bu yüzden bir çizimi değiştirmek istersen SVG dosyasını düzenlemek yerine bize yaz.
+
+Bir değişiklik eklenmeden önce `npm run check` tüm ikonları denetler: 32 × 32 çerçeve, 2 px yuvarlak çizgiler, yalnızca `currentColor`, çerçevenin içinde kalan çizim, her ikon için arama kelimeleri, bu dosyadaki sayılar ve başka bir ikona çok benzeyen ikonlar. GitHub bunu her gönderimde ve çekme isteğinde çalıştırır, web sitesi de yalnızca denetim geçerse yayımlanır. Bilerek birbirine benzeyen ikonlar [`scripts/similar-ok.txt`](scripts/similar-ok.txt) dosyasında.
 
 ## Lisans
 

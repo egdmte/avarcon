@@ -2,13 +2,13 @@
 
 **English** · [Türkçe](README.tr.md)
 
-510 rounded line icons with a Turkish accent. You get the cart, the bell and the battery. You also get the dolmuş, the simit and the tea.
+557 rounded line icons with a Turkish accent. You get the cart, the bell and the battery. You also get the dolmuş, the simit and the tea.
 
 **[Browse, search and download the icons](https://egdmte.github.io/avarcon/)**
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/overview-dark.svg">
-  <img src="docs/overview-light.svg" alt="All 510 Avarcon icons">
+  <img src="docs/overview-light.svg" alt="All 557 Avarcon icons">
 </picture>
 
 ## Use an icon
@@ -27,21 +27,21 @@ Every icon is a plain SVG file in [`icons/`](icons). Copy its code into your pag
 
 | Category | Icons |
 | --- | ---: |
-| Interface | 61 |
-| Arrows | 14 |
-| Layout | 15 |
-| Device | 55 |
-| Media | 24 |
-| Files and editing | 55 |
-| Communication | 34 |
-| Shopping | 42 |
-| Transportation | 33 |
-| City | 35 |
+| Interface | 66 |
+| Arrows | 16 |
+| Layout | 17 |
+| Device | 61 |
+| Media | 26 |
+| Files and editing | 62 |
+| Communication | 42 |
+| Shopping | 47 |
+| Transportation | 36 |
+| City | 39 |
 | Government | 23 |
 | Sports | 20 |
 | Faces | 24 |
 | Food and drink | 27 |
-| Weather | 19 |
+| Weather | 22 |
 | Health | 17 |
 | Development | 6 |
 | Culture | 6 |
@@ -65,6 +65,8 @@ Then open http://localhost:4828, or http://localhost:4828/tr/ for Turkish. The t
 ## Contributing
 
 Ideas for missing icons and better search words are welcome: [open an issue](https://github.com/egdmte/avarcon/issues). The icons are drawn in Figma and synced to this folder with [Avarcon Bridge](bridge/README.md), so please suggest changes to a drawing instead of editing its SVG file.
+
+Before a change goes in, `npm run check` tests every icon: the 32 × 32 frame, 2 px rounded strokes, `currentColor` only, artwork inside the frame, search words for each icon, the counts in this README, and icons that look almost the same as another one. GitHub runs it on every push and pull request, and the website is only published when it passes. Pairs that look alike on purpose are listed in [`scripts/similar-ok.txt`](scripts/similar-ok.txt).
 
 ## License
 

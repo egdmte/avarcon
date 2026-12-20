@@ -7,9 +7,13 @@ zoom-in: magnifier enlarge plus yakınlaştır
 zoom-out: magnifier shrink minus uzaklaştır
 settings: gear cog options preferences ayarlar dişli
 bookmark: save yer imi kaydet
+bookmark-filled: saved solid kaydedildi dolu yer imi
+bookmark-add: save favorite yer imi ekle kaydet
+bookmark-remove: unsave favorite yer imi kaldır sil
 pin: thumbtack sabitle raptiye
 sliders: filter ayarlar filtre
 filter: funnel sort süz filtre
+filter-off: clear funnel disabled filtre temizle kapalı
 menu: hamburger navigation lines menü
 more: dots options ellipsis daha fazla
 widgets: apps blocks dashboard bileşen
@@ -57,6 +61,7 @@ link: url chain connect bağlantı zincir
 link-off: unlink broken url bağlantı kopuk kaldır
 share: send nodes social paylaş
 trash: delete bin remove garbage çöp sil
+trash-restore: recover undo bin çöp geri yükle kurtar
 login: sign in enter giriş oturum aç
 logout: sign out exit leave çıkış oturum kapat
 fullscreen: expand maximize enlarge tam ekran
@@ -76,8 +81,10 @@ chevron-left: caret back previous sol geri
 chevron-right: caret next forward sağ ileri
 chevrons-left: previous çift sol geri
 chevrons-right: next çift sağ ileri
+chevrons-up: double collapse çift yukarı daralt
+chevrons-down: double expand çift aşağı genişlet
 = Layout
-window: browser app frame pencere tarayıcı
+window: browser app frame panel top pencere tarayıcı üst panel
 window-add: browser pencere ekle
 window-close: browser pencere kapat
 window-lira: browser payment money price pencere ödeme para
@@ -86,6 +93,8 @@ panel-left: sidebar layout kenar çubuğu sol
 panel-right: sidebar layout kenar çubuğu sağ
 panel-bottom: drawer layout alt panel
 split-left: columns layout bölünmüş sol
+split-left-open: columns layout sidebar bölünmüş sol aç
+split-left-close: columns layout sidebar bölünmüş sol kapat
 split-right: columns layout bölünmüş sağ
 split-right-open: sidebar expand layout aç
 split-right-close: sidebar collapse layout kapat
@@ -112,11 +121,14 @@ pc-lock: monitor bilgisayar kilit
 pc-check: monitor bilgisayar onay
 pc-warning: monitor bilgisayar uyarı
 laptop: notebook dizüstü bilgisayar
+laptop-off: computer disabled dizüstü bilgisayar kapalı
 tablet: touch cihaz ekran
 smartphone: mobile cep telefonu
+smartphone-lock: mobile secure phone cep telefonu kilit
 keyboard: keys klavye tuş
 mouse: pointer fare tıkla
 printer: print yazıcı yazdır
+printer-check: print done yazıcı yazdırıldı onay
 key-windows: keyboard super start menu logo klavye tuş başlat windows
 key-command: keyboard cmd mac apple shortcut klavye tuş komut kısayol
 key-super: keyboard meta linux shortcut klavye tuş süper kısayol
@@ -126,6 +138,8 @@ battery-low: power charge pil batarya düşük
 battery-medium: power charge half pil batarya yarım
 battery-full: power charge pil batarya dolu
 battery-charging: power bolt lightning pil batarya şarj
+battery-warning: power alert charge pil batarya uyarı
+battery-off: power disabled disconnected pil batarya kapalı
 wifi: internet network wireless kablosuz ağ
 wifi-low: internet network weak signal zayıf kablosuz ağ
 wifi-medium: wireless orta sinyal
@@ -134,6 +148,7 @@ wifi-lock: wireless ağ kilit
 wifi-warning: wireless ağ uyarı
 bluetooth: wireless connect device kablosuz
 bluetooth-connected: paired cihaz bağlı
+bluetooth-search: wireless discover scan kablosuz cihaz ara tara
 bluetooth-off: wireless disconnect kablosuz kapalı
 signal: reception bars mobile network çekim sinyal
 signal-off: offline sinyal yok
@@ -154,6 +169,7 @@ play-circle: start oynat daire
 pause: hold video music duraklat
 pause-circle: hold duraklat daire
 stop: end video music durdur
+stop-circle: end playback durdur daire
 next: skip forward track sonraki
 previous: skip back track önceki
 fast-forward-end: skip last track son ileri sar
@@ -168,6 +184,7 @@ volume: sound speaker audio ses hoparlör
 volume-low: sound speaker quiet ses kısık
 volume-medium: sound speaker ses orta
 volume-high: sound speaker loud ses yüksek
+volume-off: mute sound speaker ses kapalı sessiz hoparlör
 shuffle: random mix music karıştır karışık
 repeat: loop again music tekrarla döngü
 repeat-one: loop tek şarkı tekrarla
@@ -181,6 +198,9 @@ file-check: document done approved dosya onay
 file-text: document article notes dosya metin
 file-code: document programming script dosya kod
 file-image: document picture photo dosya resim
+file-star: favorite document dosya favori yıldız
+file-off: document disabled dosya kapalı
+file-edit: document pencil dosya düzenle kalem
 file-lock: secure dosya kilit
 file-search: find dosya ara
 file-download: save dosya indir
@@ -198,6 +218,7 @@ folder-download: save klasör indir
 folder-upload: send klasör yükle
 folder-shared: team klasör paylaşılan
 folder-star: favorite klasör yıldız
+folder-sync: directory refresh klasör eşitle senkronize
 folder-off: disabled klasör kapalı
 save: floppy disk store kaydet disket
 copy: duplicate clone kopyala
@@ -207,6 +228,7 @@ clipboard: paste board pano yapıştır
 clipboard-list: tasks notes checklist pano liste görev
 clipboard-check: tasks done checklist pano onay görev
 clipboard-add: tasks new checklist pano ekle görev
+clipboard-remove: checklist delete pano görev sil çıkar
 edit: pencil write change düzenle kalem
 undo: back revert geri al
 redo: forward again yinele
@@ -217,6 +239,7 @@ highlighter: marker fosforlu kalem
 palette: paint boya renk palet
 image: picture photo gallery resim fotoğraf görsel
 image-add: photo resim ekle
+image-off: picture hidden photo resim fotoğraf gizli kapalı
 text: type font letter metin yazı
 bold: text format strong kalın
 italic: text format slanted eğik
@@ -225,6 +248,7 @@ strikethrough: text üstü çizili
 align-left: text format sola hizala
 align-center: text format ortala
 align-right: text format sağa hizala
+align-justify: text format paragraph iki yana yasla hizala
 list: bullets items liste madde
 indent: paragraph girintiyi artır
 outdent: paragraph girintiyi azalt
@@ -233,6 +257,8 @@ list-numbered: ordered numbers steps numaralı liste
 mail: email letter envelope inbox posta mektup
 mail-open: email letter read envelope posta okundu
 mail-unread: email posta okunmamış
+mail-send: outbox email letter posta gönder giden
+mail-search: find email inbox posta ara bul
 mail-add: email posta ekle
 mail-check: email posta onay
 mail-off: email posta kapalı
@@ -242,10 +268,16 @@ chat-check: message sohbet okundu
 chat-remove: message sohbet sil
 chat-off: message comments disabled sohbet mesaj yorum kapalı
 chat-text: message bubble comment sohbet mesaj yazı
+chat-unread: message notification new sohbet okunmamış mesaj bildirim
+chat-typing: message dots writing sohbet mesaj yazıyor
+chat-lock: private secure conversation sohbet kilit gizli
 chats: messages conversation bubbles sohbet mesajlar
 send: paper plane message submit gönder
 phone: call telephone contact telefon ara
 phone-incoming: call receive gelen arama telefon
+phone-outgoing: call dial arama giden telefon
+phone-hold: call pause arama beklet telefon
+phone-add: call conference invite arama telefon ekle konferans
 phone-missed: call unanswered cevapsız arama telefon
 phone-off: call hang up end telefon kapat
 microphone: voice record audio mikrofon ses kayıt
@@ -272,6 +304,9 @@ cart-check: shopping order done sepet onay sipariş
 cart-off: basket sepet kapalı
 cart-fast: shopping express delivery quick hızlı sepet teslimat
 basket: shopping market groceries sepet market
+basket-add: shopping groceries market sepet ekle
+basket-remove: shopping groceries market sepet çıkar
+basket-check: shopping groceries market sepet onay
 shopping-bag: buy store purchase alışveriş çanta poşet
 shopping-bag-add: buy store plus alışveriş çanta ekle
 shopping-bag-check: paid alışveriş çanta onay
@@ -300,9 +335,11 @@ lira-square: money turkish currency türk lirası para
 hand-lira: pay money give payment ödeme para el lira
 receipt: bill invoice purchase fiş fatura
 receipt-lira: bill invoice money fiş fatura lira
+receipt-check: paid invoice bill fiş fatura ödendi onay
 package: box parcel delivery shipping paket kargo kutu
 package-open: box parcel unboxing paket açık kutu
 package-check: box delivered done paket teslim edildi
+package-warning: delivery alert parcel paket kargo uyarı
 package-return: box refund send back iade paket
 package-search: tracking kargo paket takip
 barcode: scan product code barkod
@@ -323,6 +360,7 @@ plane-takeoff: airplane departure flight uçak kalkış
 plane-landing: airplane arrival flight uçak iniş
 helicopter: chopper flight aircraft helikopter
 truck: delivery lorry shipping cargo kamyon kargo nakliye
+truck-fast: express delivery shipping kamyon hızlı teslimat kargo
 van: delivery vehicle minibus kamyonet panelvan
 motorcycle: motorbike courier ride motosiklet kurye
 scooter: kick electric ride skuter
@@ -337,7 +375,9 @@ steering-wheel: drive car driver direksiyon sürücü
 tire: wheel car rim lastik tekerlek jant
 seat: chair passenger reserve koltuk
 ticket: pass entry event bilet
+ticket-check: entry pass valid bilet onay giriş
 transit-card: travel pass istanbulkart ulaşım kartı akbil
+transit-card-add: travel pass istanbulkart ulaşım kartı ekle
 suitcase: baggage bavul valiz
 tent: camping kamp çadır
 luggage-cart: trolley bagaj arabası
@@ -371,7 +411,11 @@ fountain: water park square çeşme fıskiye havuz
 streetlight: lamp light street night sokak lambası ışık
 map: location travel directions harita
 map-pin: location place marker address konum adres yer
+map-pin-add: location new konum ekle işaret
+map-pin-check: location destination confirmed konum hedef onay
+map-pin-filled: location marker solid konum adres dolu
 route: path rota yol güzergah
+route-off: directions path unavailable rota yol kapalı
 navigation: gps yön navigasyon
 signpost: directions tabela yön
 map-pin-off: location disabled no gps konum kapalı
@@ -481,6 +525,9 @@ cloud: cloudy sky overcast bulut bulutlu
 cloud-upload: sync backup send bulut yükle yedek
 cloud-download: sync restore save bulut indir
 cloud-check: synced saved backup bulut eşitlendi kaydedildi
+cloud-sync: backup refresh bulut eşitle senkronize
+cloud-lock: private secure bulut kilit gizli
+cloud-warning: error alert bulut hata uyarı
 cloud-off: offline no sync bulut çevrimdışı kapalı
 cloud-sun: partly cloudy day parçalı bulutlu güneşli
 cloud-moon: partly cloudy night parçalı bulutlu gece
