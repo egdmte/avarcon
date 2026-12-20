@@ -2,13 +2,13 @@
 
 [English](README.md) · **Türkçe**
 
-Türk aksanlı, yuvarlak hatlı 511 çizgi ikon. Sepet, zil ve pil burada. Dolmuş, simit ve çay da.
+Türk aksanlı, yuvarlak hatlı 510 çizgi ikon. Sepet, zil ve pil burada. Dolmuş, simit ve çay da.
 
 **[İkonlara göz at, ara ve indir](https://egdmte.github.io/avarcon/tr/)**
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/overview-dark.svg">
-  <img src="docs/overview-light.svg" alt="511 Avarcon ikonunun tamamı">
+  <img src="docs/overview-light.svg" alt="510 Avarcon ikonunun tamamı">
 </picture>
 
 ## Bir ikonu kullan
@@ -29,7 +29,7 @@ Her ikon, [`icons/`](icons) klasöründe sade bir SVG dosyasıdır. Kodunu sayfa
 
 | Kategori | İkon |
 | --- | ---: |
-| Arayüz | 62 |
+| Arayüz | 61 |
 | Oklar | 14 |
 | Yerleşim | 15 |
 | Cihaz | 55 |

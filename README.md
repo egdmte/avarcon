@@ -2,13 +2,13 @@
 
 **English** · [Türkçe](README.tr.md)
 
-511 rounded line icons with a Turkish accent. You get the cart, the bell and the battery. You also get the dolmuş, the simit and the tea.
+510 rounded line icons with a Turkish accent. You get the cart, the bell and the battery. You also get the dolmuş, the simit and the tea.
 
 **[Browse, search and download the icons](https://egdmte.github.io/avarcon/)**
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/overview-dark.svg">
-  <img src="docs/overview-light.svg" alt="All 511 Avarcon icons">
+  <img src="docs/overview-light.svg" alt="All 510 Avarcon icons">
 </picture>
 
 ## Use an icon
@@ -27,7 +27,7 @@ Every icon is a plain SVG file in [`icons/`](icons). Copy its code into your pag
 
 | Category | Icons |
 | --- | ---: |
-| Interface | 62 |
+| Interface | 61 |
 | Arrows | 14 |
 | Layout | 15 |
 | Device | 55 |

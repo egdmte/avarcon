@@ -42,7 +42,6 @@ calendar: date event schedule takvim tarih etkinlik
 calendar-add: date event new schedule takvim etkinlik ekle
 calendar-remove: date event delete cancel takvim etkinlik sil iptal
 calendar-check: date event done booked takvim etkinlik onay rezervasyon
-calendar-clock: event takvim saat
 calendar-repeat: recurring takvim tekrar
 clock: time hour saat zaman
 clock-add: time saat ekle
