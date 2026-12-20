@@ -24,11 +24,14 @@ export function cleanSvg(inner) {
 
 const r = n => Math.round(n * 100) / 100;
 export function composeSvg(icon) {
+  const w = r(icon.w), h = r(icon.h);
+  // A thin border on the icon's own frame is a drawing guide, not part of the icon
+  // (Figma writes it first, or after the clipped content when the artwork runs past the frame)
+  const border = new RegExp(`<rect x="0\\.5" y="0\\.5" width="${w - 1}" height="${h - 1}" stroke="[^"]*"\\s*/>`);
   const body = icon.parts.map(p => {
-    const inner = cleanSvg(p.svg.replace(/^[\s\S]*?<svg[^>]*>/, '').replace(/<\/svg>\s*$/, ''));
+    const inner = cleanSvg(p.svg.replace(/^[\s\S]*?<svg[^>]*>/, '').replace(/<\/svg>\s*$/, '').replace(border, ''));
     const dx = r(p.x - icon.x), dy = r(p.y - icon.y);
     return dx || dy ? `<g transform="translate(${dx} ${dy})">${inner}</g>` : inner;
   }).join('');
-  const w = r(icon.w), h = r(icon.h);
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" fill="none">${body}</svg>\n`;
 }

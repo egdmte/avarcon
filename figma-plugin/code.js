@@ -5,7 +5,7 @@ const MAX = 64;        // anything bigger is a construction drawing, not an icon
 const GAP_X = 3.05;    // loose pieces this close together count as one icon
 const GAP_Y = 4;
 const cache = new Map(); // node id -> svg
-let page = null, timer = null, busy = false, again = false;
+let page = null, timer = null, busy = 0, again = false; // busy: when the running sync started
 
 const box = n => n.absoluteRenderBounds || n.absoluteBoundingBox;
 const whole = n => n.type === 'FRAME' || n.type === 'COMPONENT' || n.type === 'INSTANCE';
@@ -34,14 +34,19 @@ function findIcons(nodes) {
 }
 
 async function sync() {
-  if (busy) { again = true; return null; }
-  busy = true;
+  // A sync that has hung for 20 s (an export of a node removed meanwhile) no longer blocks the next one
+  if (busy && Date.now() - busy < 20000) { again = true; return null; }
+  busy = Date.now();
   try {
     const icons = [];
     for (const g of findIcons(page.children)) {
       const parts = [];
       for (const { n, b } of g) {
-        if (!cache.has(n.id)) cache.set(n.id, await n.exportAsync({ format: 'SVG_STRING' }));
+        if (n.removed) { again = true; continue; }
+        if (!cache.has(n.id)) {
+          try { cache.set(n.id, await n.exportAsync({ format: 'SVG_STRING' })); }
+          catch (e) { if (n.removed) { again = true; continue; } throw e; } // removed while exporting: skip it, sync again
+        }
         const f = whole(n) ? n.absoluteBoundingBox : b;
         parts.push({ x: f.x, y: f.y, svg: cache.get(n.id) });
       }
@@ -55,7 +60,7 @@ async function sync() {
     figma.ui.postMessage({ type: 'sync', body: { file: figma.root.name, page: page.name, icons } });
     return { icons: icons.length };
   } finally {
-    busy = false;
+    busy = 0;
     if (again) { again = false; later(); }
   }
 }

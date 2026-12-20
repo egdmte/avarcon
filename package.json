@@ -2,7 +2,7 @@
   "name": "avarcon",
   "version": "1.0.0",
   "private": true,
-  "description": "356 rounded line icons with a Turkish accent, as plain SVG files",
+  "description": "511 rounded line icons with a Turkish accent, as plain SVG files",
   "keywords": ["icons", "icon set", "svg", "line icons", "turkish", "turkey"],
   "license": "MIT",
   "homepage": "https://egdmte.github.io/avarcon/",
@@ -13,7 +13,8 @@
   "exports": { "./icons/*": "./icons/*", "./package.json": "./package.json" },
   "scripts": {
     "site": "node site/build.mjs --serve",
-    "build": "node site/build.mjs && node docs/overview.mjs",
+    "build": "node site/build.mjs && node docs/overview.mjs && node plugin/build.mjs",
+    "plugin": "node plugin/build.mjs",
     "bridge": "node bridge/server.mjs"
   }
 }

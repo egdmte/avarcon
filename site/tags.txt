@@ -6,6 +6,9 @@ search: find magnifier look ara arama büyüteç
 zoom-in: magnifier enlarge plus yakınlaştır
 zoom-out: magnifier shrink minus uzaklaştır
 settings: gear cog options preferences ayarlar dişli
+bookmark: save yer imi kaydet
+pin: thumbtack sabitle raptiye
+sliders: filter ayarlar filtre
 filter: funnel sort süz filtre
 menu: hamburger navigation lines menü
 more: dots options ellipsis daha fazla
@@ -21,7 +24,9 @@ info: information about details bilgi hakkında
 help: question support faq yardım soru destek
 warning: alert caution danger triangle uyarı dikkat tehlike
 heart: like favorite love kalp beğen favori
+heart-filled: favorite dolu kalp beğen
 star: favorite rating bookmark yıldız puan favori
+star-filled: rating dolu yıldız favori
 star-half: rating review yarım yıldız puan
 eye: view show visible watch göz göster
 eye-off: hide hidden invisible gizle
@@ -31,8 +36,18 @@ key: password access unlock anahtar şifre
 fingerprint: biometric touch id identity parmak izi
 bell: notification alert reminder bildirim zil
 bell-off: mute silent notification sessiz bildirim kapalı
+bell-dot: notification bildirim zil yeni
+bell-check: notification bildirim zil onay
 calendar: date event schedule takvim tarih etkinlik
+calendar-add: date event new schedule takvim etkinlik ekle
+calendar-remove: date event delete cancel takvim etkinlik sil iptal
+calendar-check: date event done booked takvim etkinlik onay rezervasyon
+calendar-clock: event takvim saat
+calendar-repeat: recurring takvim tekrar
 clock: time hour saat zaman
+clock-add: time saat ekle
+clock-check: time saat onay
+history: recent geçmiş zaman
 loader: loading spinner wait progress yükleniyor bekle
 refresh: reload sync update arrows yenile güncelle
 restart: reload redo reset yeniden başlat
@@ -40,6 +55,7 @@ download: save arrow down indir
 upload: send arrow up yükle
 external-link: open new tab outside dış bağlantı yeni sekme
 link: url chain connect bağlantı zincir
+link-off: unlink broken url bağlantı kopuk kaldır
 share: send nodes social paylaş
 trash: delete bin remove garbage çöp sil
 login: sign in enter giriş oturum aç
@@ -51,12 +67,20 @@ arrow-up: direction north yukarı ok
 arrow-down: direction south aşağı ok
 arrow-left: direction back west sol geri ok
 arrow-right: direction forward next east sağ ileri ok
+arrow-up-left: northwest ok sol yukarı
+arrow-up-right: northeast ok sağ yukarı
+arrow-down-left: southwest ok sol aşağı
+arrow-down-right: southeast ok sağ aşağı
 chevron-up: caret collapse yukarı
 chevron-down: caret expand dropdown aşağı
 chevron-left: caret back previous sol geri
 chevron-right: caret next forward sağ ileri
+chevrons-left: previous çift sol geri
+chevrons-right: next çift sağ ileri
 = Layout
 window: browser app frame pencere tarayıcı
+window-add: browser pencere ekle
+window-close: browser pencere kapat
 window-lira: browser payment money price pencere ödeme para
 terminal: console code command shell komut kod
 panel-left: sidebar layout kenar çubuğu sol
@@ -67,8 +91,36 @@ split-right: columns layout bölünmüş sağ
 split-right-open: sidebar expand layout aç
 split-right-close: sidebar collapse layout kapat
 split-stack: rows layout horizontal satır
+draw-over-other-apps: overlay floating window permission display bindirme üstte göster izin
+draw-over-other-apps-2: overlay letter window permission bindirme harf pencere izin
 = Device
 shutdown: power off on button kapat güç
+disk: drive hard storage ssd hdd save depolama sabit sürücü
+disk-warn: drive hard storage full error warning alert depolama sabit sürücü dolu uyarı hata
+disk-add: drive storage new connect plus depolama sabit sürücü ekle yeni
+disk-remove: drive storage eject minus depolama sabit sürücü çıkar kaldır
+disk-check: drive storage healthy done ok depolama sabit sürücü onay sağlam
+disk-error: drive storage failed broken x depolama sabit sürücü hata bozuk arıza
+disk-off: drive storage disconnected offline depolama sabit sürücü bağlı değil kapalı
+pc: computer desktop monitor screen bilgisayar masaüstü ekran monitör
+pc-send: computer share cast send bilgisayar gönder paylaş yansıt
+pc-receive: computer receive incoming input bilgisayar al gelen alma
+pc-connection: computers network link remote bilgisayar ağ bağlantı uzak
+pc-outbound: computers transfer send outgoing bilgisayar aktarım giden gönder
+pc-inbound: computers transfer receive incoming bilgisayar aktarım gelen al
+pc-off: monitor bilgisayar kapalı
+pc-lock: monitor bilgisayar kilit
+pc-check: monitor bilgisayar onay
+pc-warning: monitor bilgisayar uyarı
+laptop: notebook dizüstü bilgisayar
+tablet: touch cihaz ekran
+smartphone: mobile cep telefonu
+keyboard: keys klavye tuş
+mouse: pointer fare tıkla
+printer: print yazıcı yazdır
+key-windows: keyboard super start menu logo klavye tuş başlat windows
+key-command: keyboard cmd mac apple shortcut klavye tuş komut kısayol
+key-super: keyboard meta linux shortcut klavye tuş süper kısayol
 plug: power electricity charge fiş elektrik
 battery-empty: power charge dead pil batarya boş
 battery-low: power charge pil batarya düşük
@@ -77,17 +129,31 @@ battery-full: power charge pil batarya dolu
 battery-charging: power bolt lightning pil batarya şarj
 wifi: internet network wireless kablosuz ağ
 wifi-low: internet network weak signal zayıf kablosuz ağ
+wifi-medium: wireless orta sinyal
 wifi-off: internet offline disconnected çevrimdışı kablosuz
+wifi-lock: wireless ağ kilit
+wifi-warning: wireless ağ uyarı
 bluetooth: wireless connect device kablosuz
+bluetooth-connected: paired cihaz bağlı
 bluetooth-off: wireless disconnect kablosuz kapalı
 signal: reception bars mobile network çekim sinyal
+signal-off: offline sinyal yok
 hotspot: tethering broadcast share internet erişim noktası
+hotspot-off: tethering erişim noktası kapalı
+router: modem yönlendirici ağ
+ethernet: network ağ kablosu
+usb: flash bellek bağlantı
+headphones: headset kulaklık
+speaker: sound hoparlör ses
+gamepad: controller oyun kumanda
 brightness: light screen display parlaklık ekran ışık
 brightness-low: dim light screen parlaklık kısık
 moon: night dark mode sleep ay gece karanlık
 = Media
 play: start video music oynat başlat
+play-circle: start oynat daire
 pause: hold video music duraklat
+pause-circle: hold duraklat daire
 stop: end video music durdur
 next: skip forward track sonraki
 previous: skip back track önceki
@@ -105,43 +171,77 @@ volume-medium: sound speaker ses orta
 volume-high: sound speaker loud ses yüksek
 shuffle: random mix music karıştır karışık
 repeat: loop again music tekrarla döngü
+repeat-one: loop tek şarkı tekrarla
 camera: photo picture lens kamera fotoğraf
+camera-off: photo disabled no camera kamera kapalı fotoğraf
 = Files and editing
 file: document page paper dosya belge
 file-add: document new create dosya ekle yeni
+file-remove: document delete dosya çıkar sil
 file-check: document done approved dosya onay
 file-text: document article notes dosya metin
 file-code: document programming script dosya kod
 file-image: document picture photo dosya resim
+file-lock: secure dosya kilit
+file-search: find dosya ara
+file-download: save dosya indir
+file-upload: send dosya yükle
+file-audio: sound dosya ses
+file-video: movie dosya video
 folder: directory files klasör
 folder-open: directory files klasör açık
 folder-add: directory new create klasör ekle yeni
+folder-remove: directory delete klasör çıkar sil
 folder-check: directory done klasör onay
 folder-lock: directory private secure klasör kilitli gizli
+folder-search: find klasör ara
+folder-download: save klasör indir
+folder-upload: send klasör yükle
+folder-shared: team klasör paylaşılan
+folder-star: favorite klasör yıldız
+folder-off: disabled klasör kapalı
 save: floppy disk store kaydet disket
 copy: duplicate clone kopyala
+paperclip: attachment ek dosya ataş
+archive: box arşiv sakla
 clipboard: paste board pano yapıştır
 clipboard-list: tasks notes checklist pano liste görev
 clipboard-check: tasks done checklist pano onay görev
+clipboard-add: tasks new checklist pano ekle görev
 edit: pencil write change düzenle kalem
 undo: back revert geri al
 redo: forward again yinele
 crop: trim cut image kırp
 cut: scissors trim kes makas
+eraser: clear silgi temizle
+highlighter: marker fosforlu kalem
+palette: paint boya renk palet
 image: picture photo gallery resim fotoğraf görsel
+image-add: photo resim ekle
 text: type font letter metin yazı
 bold: text format strong kalın
 italic: text format slanted eğik
 underline: text format altı çizili
+strikethrough: text üstü çizili
 align-left: text format sola hizala
 align-center: text format ortala
 align-right: text format sağa hizala
 list: bullets items liste madde
+indent: paragraph girintiyi artır
+outdent: paragraph girintiyi azalt
 list-numbered: ordered numbers steps numaralı liste
 = Communication
 mail: email letter envelope inbox posta mektup
 mail-open: email letter read envelope posta okundu
+mail-unread: email posta okunmamış
+mail-add: email posta ekle
+mail-check: email posta onay
+mail-off: email posta kapalı
 chat: message bubble comment talk sohbet mesaj yorum
+chat-add: message new comment sohbet mesaj yeni yorum ekle
+chat-check: message sohbet okundu
+chat-remove: message sohbet sil
+chat-off: message comments disabled sohbet mesaj yorum kapalı
 chat-text: message bubble comment sohbet mesaj yazı
 chats: messages conversation bubbles sohbet mesajlar
 send: paper plane message submit gönder
@@ -155,17 +255,28 @@ video: camera call record meeting görüntülü kamera
 video-off: camera call hidden görüntü kapalı kamera
 user: person account profile kullanıcı kişi profil hesap
 users: people group team kullanıcılar kişiler ekip
+users-add: team grup ekle
+users-remove: team grup çıkar
+users-check: team grup onay
 user-add: person invite new account kişi ekle davet
+user-remove: person delete account kişi çıkar sil
+user-check: person verified approved account kişi onaylı doğrulandı
+user-off: account kullanıcı kapalı
+user-lock: profile kullanıcı kilit
+user-settings: preferences kullanıcı ayarlar
 megaphone: announce marketing loud duyuru megafon
 = Shopping
 cart: shopping basket buy checkout sepet alışveriş
 cart-add: shopping buy plus sepete ekle
 cart-remove: shopping minus sepetten çıkar
 cart-check: shopping order done sepet onay sipariş
+cart-off: basket sepet kapalı
 cart-fast: shopping express delivery quick hızlı sepet teslimat
 basket: shopping market groceries sepet market
 shopping-bag: buy store purchase alışveriş çanta poşet
 shopping-bag-add: buy store plus alışveriş çanta ekle
+shopping-bag-check: paid alışveriş çanta onay
+shopping-bag-remove: delete alışveriş çanta çıkar
 store: shop market business mağaza dükkan
 tag: price label sale etiket fiyat
 coupon: discount voucher offer kupon indirim
@@ -173,9 +284,17 @@ percent: discount sale rate yüzde indirim
 gift: present surprise box hediye
 card: credit debit payment bank kart kredi ödeme
 card-add: credit payment new kart ekle
+card-check: payment kart ödeme onay
+card-remove: payment kart sil
 card-off: credit payment declined kart reddedildi
 card-contactless: credit nfc tap payment temassız kart ödeme
 wallet: money payment purse cüzdan para
+atm: cash bankamatik para çekme
+bank: finance banka para
+calculator: math hesap makinesi
+piggy-bank: savings kumbara birikim
+exchange: swap değişim döviz
+safe: vault kasa güvenli
 cash: money banknote bill nakit para
 coins: money change savings bozuk para
 lira-square: money turkish currency türk lirası para
@@ -186,6 +305,7 @@ package: box parcel delivery shipping paket kargo kutu
 package-open: box parcel unboxing paket açık kutu
 package-check: box delivered done paket teslim edildi
 package-return: box refund send back iade paket
+package-search: tracking kargo paket takip
 barcode: scan product code barkod
 qr-code: scan code link karekod
 = Transportation
@@ -219,6 +339,9 @@ tire: wheel car rim lastik tekerlek jant
 seat: chair passenger reserve koltuk
 ticket: pass entry event bilet
 transit-card: travel pass istanbulkart ulaşım kartı akbil
+suitcase: baggage bavul valiz
+tent: camping kamp çadır
+luggage-cart: trolley bagaj arabası
 = City
 apartment: building home flat residential apartman bina daire
 office: building work company ofis iş yeri bina
@@ -237,6 +360,11 @@ church: christian religion cross kilise ibadet
 synagogue: jewish religion star sinagog ibadet
 bridge: bosphorus crossing road köprü boğaz
 tower: galata landmark building kule
+vapur-iskelesi: ferry pier vapur iskelesi
+saat-kulesi: clock tower izmir saat kulesi
+kiz-kulesi: maiden tower istanbul kız kulesi
+yali: mansion boğaz yalı
+kapali-carsi: grand bazaar istanbul kapalı çarşı kapalıçarşı
 park: tree bench nature outdoor bahçe
 tree: nature plant forest green ağaç doğa
 bench: seat park rest bank
@@ -244,6 +372,10 @@ fountain: water park square çeşme fıskiye havuz
 streetlight: lamp light street night sokak lambası ışık
 map: location travel directions harita
 map-pin: location place marker address konum adres yer
+route: path rota yol güzergah
+navigation: gps yön navigasyon
+signpost: directions tabela yön
+map-pin-off: location disabled no gps konum kapalı
 compass: direction navigate north explore pusula yön
 recycling: recycle environment green reuse geri dönüşüm çevre
 = Government
@@ -261,6 +393,8 @@ flag: country nation report bayrak ülke
 tax: percent finance document vergi
 shield: security protect safe kalkan güvenlik koruma
 shield-check: security protected verified güvenlik onay
+shield-off: security unprotected disabled kalkan güvenlik kapalı korumasız
+shield-warning: security alert threat kalkan güvenlik uyarı tehdit
 police-badge: officer sheriff security polis rozet
 police-car: patrol emergency vehicle polis arabası
 ambulance: emergency medical vehicle ambulans acil
@@ -317,6 +451,11 @@ dizzy: dead knocked out baş dönmesi sersem
 = Food and drink
 tea: turkish glass drink hot çay bardak
 turkish-coffee: cezve ibrik hot drink türk kahvesi
+borek: spiral pastry börek
+pide: flatbread ekmek pide
+manti: dumpling mantı
+menemen: eggs pan yumurta tava
+lokum: turkish delight tatlı lokum
 coffee: cup mug hot drink kahve fincan
 teapot: caydanlik kettle brew çaydanlık demlik
 simit: bagel sesame ring bread gevrek
@@ -340,6 +479,10 @@ serving: restaurant waiter food dish servis garson yemek
 = Weather
 sun: sunny day light hot güneş gündüz
 cloud: cloudy sky overcast bulut bulutlu
+cloud-upload: sync backup send bulut yükle yedek
+cloud-download: sync restore save bulut indir
+cloud-check: synced saved backup bulut eşitlendi kaydedildi
+cloud-off: offline no sync bulut çevrimdışı kapalı
 cloud-sun: partly cloudy day parçalı bulutlu güneşli
 cloud-moon: partly cloudy night parçalı bulutlu gece
 rain: drizzle wet shower yağmur
@@ -371,3 +514,19 @@ brain: mind think neurology beyin zihin
 lungs: breathe respiratory akciğer nefes
 bone: skeleton orthopedics kemik ortopedi
 mask: medical face protection maske koruma
+
+= Development
+code: programming kod yazılım
+braces: brackets süslü parantez
+bug: debug hata böcek
+database: storage veri tabanı veritabanı
+server: hosting sunucu
+git-branch: version sürüm dal
+
+= Culture
+nazar-boncugu: evil eye charm nazar boncuğu
+saz: lute bağlama müzik
+tavla: backgammon oyun tavla
+okey-tile: number game taş okey
+kilim: rug carpet halı kilim
+davul: drum müzik davul

@@ -1,0 +1,130 @@
+<!doctype html>
+<meta charset="utf-8">
+<style>
+*{box-sizing:border-box}
+body{margin:0;height:100vh;display:flex;flex-direction:column;background:var(--figma-color-bg,#fff);color:var(--figma-color-text,#1e1e1e);font:12px/1.4 Inter,system-ui,sans-serif}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--figma-color-border-selected,#0d99ff);outline-offset:-2px}
+.top{padding:12px}
+#q{width:100%;height:32px;padding:0 10px;border:1px solid transparent;border-radius:8px;background:var(--figma-color-bg-secondary,#f5f5f5)}
+#q::placeholder{color:var(--figma-color-text-secondary,#666);opacity:1}
+main{flex:1;overflow-y:auto;padding:0 12px 12px}
+h2{position:sticky;top:0;margin:0;padding:8px 0;background:var(--figma-color-bg,#fff);font-size:12px;font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(7,1fr);gap:2px;margin-bottom:8px}
+.grid button{display:grid;place-items:center;aspect-ratio:1;padding:0;border:0;border-radius:8px;background:none;cursor:grab}
+.grid button:hover{background:var(--figma-color-bg-hover,#f0f0f0)}
+.grid button:active{background:var(--figma-color-bg-selected,#e5f4ff)}
+.grid svg{width:24px;height:24px;pointer-events:none}
+[hidden]{display:none!important}
+#none{margin:24px 12px;color:var(--figma-color-text-secondary,#666);text-align:center}
+footer{display:grid;gap:8px;padding:10px 12px 12px;border-top:1px solid var(--figma-color-border,#e6e6e6)}
+.row{display:flex;align-items:center;gap:8px}
+#hint{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--figma-color-text-secondary,#666)}
+#hint.bad{color:var(--figma-color-text-danger,#dc3412)}
+#lang{padding:2px 6px;border:0;border-radius:6px;background:none;color:var(--figma-color-text-secondary,#666);font-weight:600;cursor:pointer}
+#lang:hover{background:var(--figma-color-bg-hover,#f0f0f0)}
+fieldset{display:flex;margin:0;padding:2px;border:0;border-radius:8px;background:var(--figma-color-bg-secondary,#f5f5f5)}
+fieldset label{position:relative}
+fieldset input{position:absolute;opacity:0}
+fieldset span{display:grid;place-items:center;min-width:34px;height:26px;padding:0 8px;border-radius:6px;color:var(--figma-color-text-secondary,#666);cursor:pointer}
+fieldset input:checked+span{background:var(--figma-color-bg,#fff);color:var(--figma-color-text,#1e1e1e);font-weight:600}
+fieldset input:focus-visible+span{outline:2px solid var(--figma-color-border-selected,#0d99ff)}
+fieldset:disabled{opacity:.45}
+fieldset:disabled span{cursor:default}
+#color{width:34px;height:30px;padding:3px;border:0;border-radius:8px;background:var(--figma-color-bg-secondary,#f5f5f5);cursor:pointer}
+.row .push{margin-left:auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+</style>
+<div class="top"><input id="q" type="search" autocomplete="off" spellcheck="false" autofocus></div>
+<main><p id="none" role="status" hidden></p></main>
+<footer>
+  <div class="row"><span id="hint" role="status"></span><button id="lang" type="button"></button></div>
+  <div class="row">
+    <fieldset id="size"><legend class="sr"></legend></fieldset>
+    <input id="color" type="color" value="#000000">
+    <fieldset id="mode" class="push"><legend class="sr"></legend>
+      <label><input type="radio" name="mode" value="add" checked><span></span></label>
+      <label><input type="radio" name="mode" value="replace"><span></span></label>
+    </fieldset>
+  </div>
+</footer>
+<script>
+const groups = __GROUPS__;
+const words = { tr: {
+  search: 'Türkçe veya İngilizce ara', hint: 'Eklemek için tıkla ya da tuvale sürükle', none: 'İkon bulunamadı. Daha kısa bir kelime dene.', size: 'Piksel olarak boyut', color: 'Renk',
+  mode: 'Tıklayınca', add: 'Ekle', replace: 'Değiştir', swap: n => `Seçili ${n} ikonu değiştirmek için bir ikona tıkla`, failed: 'İkon buraya eklenemedi. Başka bir yer seç.'
+}, en: {
+  search: 'Search in English or Turkish', hint: 'Click to add, or drag onto the canvas', none: 'No icon found. Try a shorter word.', size: 'Size in pixels', color: 'Color',
+  mode: 'On click', add: 'Add', replace: 'Replace', swap: n => `Click an icon to replace ${n === 1 ? 'the selected one' : `the ${n} selected`}`, failed: 'The icon couldn’t be added here. Pick another spot.'
+} };
+let lang, say;
+const $ = id => document.getElementById(id), send = m => parent.postMessage({ pluginMessage: m }, '*');
+
+$('size').insertAdjacentHTML('beforeend', [16, 24, 32, 48].map(s => `<label><input type="radio" name="size" value="${s}"${s === 24 ? ' checked' : ''}><span>${s}</span></label>`).join(''));
+const [addMode, replaceMode] = $('mode').querySelectorAll('input');
+function speak(l) {
+  lang = l; say = words[l]; document.documentElement.lang = l;
+  $('q').placeholder = say.search; $('q').setAttribute('aria-label', say.search);
+  $('color').title = say.color; $('color').setAttribute('aria-label', say.color);
+  $('size').firstElementChild.textContent = say.size; $('mode').firstElementChild.textContent = say.mode; $('none').textContent = say.none;
+  addMode.nextElementSibling.textContent = say.add; replaceMode.nextElementSibling.textContent = say.replace;
+  document.querySelectorAll('h2').forEach((h, i) => h.textContent = groups[i][l]);
+  const other = l === 'tr' ? 'en' : 'tr'; $('lang').textContent = other.toUpperCase(); $('lang').title = other === 'tr' ? 'Türkçe' : 'English'; $('lang').setAttribute('aria-label', $('lang').title);
+  hint();
+}
+$('lang').onclick = () => { speak(lang === 'tr' ? 'en' : 'tr'); send({ type: 'language', language: lang }); };
+
+// Same matching as the website (site/app.js): Turkish letters match their plain versions, and a final k may soften to ğ
+const plain = s => s.toLocaleLowerCase('tr').replace(/ı/g, 'i').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/-/g, ' ');
+const starts = (x, w) => x.startsWith(w) || w.length > 2 && w.endsWith('k') && x.startsWith(w.slice(0, -1) + 'g');
+
+const buttons = [];
+for (const g of groups) {
+  const section = document.createElement('section'), grid = document.createElement('div');
+  section.innerHTML = '<h2></h2>'; grid.className = 'grid'; section.append(grid);
+  for (const [name, tags, svg] of g.icons) {
+    const b = document.createElement('button');
+    b.type = 'button'; b.draggable = true; b.innerHTML = svg; b.title = name; b.setAttribute('aria-label', name);
+    b.icon = { name, svg }; b.words = plain(name + ' ' + tags).split(/\s+/);
+    b.onclick = () => pick(b);
+    b.onmouseenter = b.onfocus = () => hint(name);
+    b.onmouseleave = b.onblur = () => hint();
+    b.ondragend = e => {
+      if (e.view.length === 0) return; // dropped inside this window
+      parent.postMessage({ pluginDrop: { clientX: e.clientX, clientY: e.clientY, items: [{ type: 'application/x-avarcon', data: JSON.stringify(order(b)) }] } }, '*');
+    };
+    grid.append(b); buttons.push(b);
+  }
+  document.querySelector('main').append(section);
+}
+
+let selected = 0;
+const order = b => ({ icon: b.icon, size: +$('size').querySelector(':checked').value, color: $('color').value });
+const pick = b => send(Object.assign({ type: replaceMode.checked ? 'replace' : 'add' }, order(b)));
+function hint(text, bad) { $('hint').textContent = text || (replaceMode.checked ? say.swap(selected) : say.hint); $('hint').className = bad ? 'bad' : ''; }
+function selection(n) {
+  selected = n; replaceMode.disabled = !n; replaceMode.nextElementSibling.style.opacity = n ? '' : '.45';
+  if (!n) addMode.checked = true;
+  modeChanged();
+}
+function modeChanged() { $('size').disabled = $('color').disabled = replaceMode.checked; hint(); } // replacing keeps the old size and color
+$('mode').onchange = modeChanged;
+
+$('q').oninput = () => {
+  const wanted = plain($('q').value).split(/\s+/).filter(Boolean);
+  for (const b of buttons) b.hidden = !wanted.every(w => b.words.some(x => starts(x, w)));
+  for (const s of document.querySelectorAll('section')) s.hidden = !s.querySelector('button:not([hidden])');
+  $('none').hidden = buttons.some(b => !b.hidden);
+  document.querySelector('main').scrollTop = 0;
+};
+$('q').onkeydown = e => { if (e.key === 'Enter' && $('q').value.trim()) { const b = buttons.find(b => !b.hidden); if (b) pick(b); } };
+
+onmessage = e => {
+  const m = e.data.pluginMessage;
+  if (!m) return;
+  if (m.type === 'selection') selection(m.icons);
+  if (m.type === 'language') speak(m.language);
+  if (m.type === 'failed') hint(say.failed, true);
+};
+speak(/^tr/i.test(navigator.language) ? 'tr' : 'en'); selection(0); send({ type: 'ready' });
+</script>

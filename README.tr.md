@@ -2,13 +2,13 @@
 
 [English](README.md) · **Türkçe**
 
-Türk aksanlı, yuvarlak hatlı 356 çizgi ikon. Sepet, zil ve pil burada. Dolmuş, simit ve çay da.
+Türk aksanlı, yuvarlak hatlı 511 çizgi ikon. Sepet, zil ve pil burada. Dolmuş, simit ve çay da.
 
 **[İkonlara göz at, ara ve indir](https://egdmte.github.io/avarcon/tr/)**
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/overview-dark.svg">
-  <img src="docs/overview-light.svg" alt="356 Avarcon ikonunun tamamı">
+  <img src="docs/overview-light.svg" alt="511 Avarcon ikonunun tamamı">
 </picture>
 
 ## Bir ikonu kullan
@@ -29,22 +29,24 @@ Her ikon, [`icons/`](icons) klasöründe sade bir SVG dosyasıdır. Kodunu sayfa
 
 | Kategori | İkon |
 | --- | ---: |
-| Arayüz | 46 |
-| Oklar | 8 |
-| Yerleşim | 11 |
-| Cihaz | 17 |
-| Medya | 20 |
-| Dosya ve düzenleme | 31 |
-| İletişim | 18 |
-| Alışveriş | 30 |
-| Ulaşım | 30 |
-| Şehir | 26 |
-| Devlet | 21 |
+| Arayüz | 62 |
+| Oklar | 14 |
+| Yerleşim | 15 |
+| Cihaz | 55 |
+| Medya | 24 |
+| Dosya ve düzenleme | 55 |
+| İletişim | 34 |
+| Alışveriş | 42 |
+| Ulaşım | 33 |
+| Şehir | 35 |
+| Devlet | 23 |
 | Spor | 20 |
 | Yüzler | 24 |
-| Yiyecek ve içecek | 22 |
-| Hava durumu | 15 |
+| Yiyecek ve içecek | 27 |
+| Hava durumu | 19 |
 | Sağlık | 17 |
+| Yazılım | 6 |
+| Kültür | 6 |
 
 ## Nasıl çizildiler
 

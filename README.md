@@ -2,13 +2,13 @@
 
 **English** · [Türkçe](README.tr.md)
 
-356 rounded line icons with a Turkish accent. You get the cart, the bell and the battery. You also get the dolmuş, the simit and the tea.
+511 rounded line icons with a Turkish accent. You get the cart, the bell and the battery. You also get the dolmuş, the simit and the tea.
 
 **[Browse, search and download the icons](https://egdmte.github.io/avarcon/)**
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/overview-dark.svg">
-  <img src="docs/overview-light.svg" alt="All 356 Avarcon icons">
+  <img src="docs/overview-light.svg" alt="All 511 Avarcon icons">
 </picture>
 
 ## Use an icon
@@ -27,22 +27,24 @@ Every icon is a plain SVG file in [`icons/`](icons). Copy its code into your pag
 
 | Category | Icons |
 | --- | ---: |
-| Interface | 46 |
-| Arrows | 8 |
-| Layout | 11 |
-| Device | 17 |
-| Media | 20 |
-| Files and editing | 31 |
-| Communication | 18 |
-| Shopping | 30 |
-| Transportation | 30 |
-| City | 26 |
-| Government | 21 |
+| Interface | 62 |
+| Arrows | 14 |
+| Layout | 15 |
+| Device | 55 |
+| Media | 24 |
+| Files and editing | 55 |
+| Communication | 34 |
+| Shopping | 42 |
+| Transportation | 33 |
+| City | 35 |
+| Government | 23 |
 | Sports | 20 |
 | Faces | 24 |
-| Food and drink | 22 |
-| Weather | 15 |
+| Food and drink | 27 |
+| Weather | 19 |
 | Health | 17 |
+| Development | 6 |
+| Culture | 6 |
 
 ## How they are drawn
 

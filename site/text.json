@@ -66,7 +66,7 @@
     "groups": {
       "Interface": "Arayüz", "Arrows": "Oklar", "Layout": "Yerleşim", "Device": "Cihaz", "Media": "Medya", "Files and editing": "Dosya ve düzenleme",
       "Communication": "İletişim", "Shopping": "Alışveriş", "Transportation": "Ulaşım", "City": "Şehir", "Government": "Devlet", "Sports": "Spor",
-      "Faces": "Yüzler", "Food and drink": "Yiyecek ve içecek", "Weather": "Hava durumu", "Health": "Sağlık", "New": "Yeni"
+      "Faces": "Yüzler", "Food and drink": "Yiyecek ve içecek", "Weather": "Hava durumu", "Health": "Sağlık", "Development": "Yazılım", "Culture": "Kültür", "New": "Yeni"
     }
   }
 }
